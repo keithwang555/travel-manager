@@ -233,7 +233,7 @@
             <div>
               <button onclick="toggleDetails('wallet-hyatt-details', this)" class="w-full pt-2 border-t border-stone-100 dark:border-slate-800 flex items-center justify-between text-left text-xs font-medium text-slate-500 hover:text-slate-900 dark:hover:text-white transition">
                 <span>View room & property nuances</span>
-                <i data-lucide="chevron-down" class="w-4 h-4 shrink-0 transition-transform duration-200"></i>
+                <span class="toggle-chevron inline-flex transition-transform duration-200"><i data-lucide="chevron-down" class="w-4 h-4 shrink-0"></i></span>
               </button>
               <div id="wallet-hyatt-details" class="hidden pt-3 space-y-2 text-[13px] text-slate-600 dark:text-slate-300">
                 <div>• <strong>Room:</strong> 1 Queen Bed, City View (20 sqm, walk-in rain shower, table & chairs; Floor 10/11 high floor & 11:00 AM arrival logged).</div>
@@ -274,7 +274,7 @@
             <div>
               <button onclick="toggleDetails('wallet-scoot-details', this)" class="w-full pt-2 border-t border-stone-100 dark:border-slate-800 flex items-center justify-between text-left text-xs font-medium text-slate-500 hover:text-slate-900 dark:hover:text-white transition">
                 <span>View seats & bag-drop deadlines</span>
-                <i data-lucide="chevron-down" class="w-4 h-4 shrink-0 transition-transform duration-200"></i>
+                <span class="toggle-chevron inline-flex transition-transform duration-200"><i data-lucide="chevron-down" class="w-4 h-4 shrink-0"></i></span>
               </button>
               <div id="wallet-scoot-details" class="hidden pt-3 space-y-2 text-[13px] text-slate-600 dark:text-slate-300">
                 <div>• <strong>Outbound TR 880 (Sun, Dec 13):</strong> SIN T1 03:05 → KIX T1 10:15 (B787-9, 6h 10m). Seats <strong>32C</strong> (Heping) & <strong>32B</strong> (Ethan).</div>
@@ -313,7 +313,7 @@
             <div>
               <button onclick="toggleDetails('wallet-usj-details', this)" class="w-full pt-2 border-t border-stone-100 dark:border-slate-800 flex items-center justify-between text-left text-xs font-medium text-slate-500 hover:text-slate-900 dark:hover:text-white transition">
                 <span>View ticket codes, timed slots & attach PDFs</span>
-                <i data-lucide="chevron-down" class="w-4 h-4 shrink-0 transition-transform duration-200"></i>
+                <span class="toggle-chevron inline-flex transition-transform duration-200"><i data-lucide="chevron-down" class="w-4 h-4 shrink-0"></i></span>
               </button>
               <div id="wallet-usj-details" class="hidden pt-3 space-y-2 text-[13px] text-slate-600 dark:text-slate-300">
                 <div>• <strong>1-Day Studio Passes:</strong> Adult <span class="font-mono">USJ-P1X000000JNPMM</span> (¥9,400) & Child <span class="font-mono">USJ-P1X000000JNPMN</span> (¥5,800).</div>
@@ -366,7 +366,7 @@
             <div>
               <button onclick="toggleDetails('wallet-kids-plaza-details', this)" class="w-full pt-2 border-t border-stone-100 dark:border-slate-800 flex items-center justify-between text-left text-xs font-medium text-slate-500 hover:text-slate-900 dark:hover:text-white transition">
                 <span>View entry rules & station exit</span>
-                <i data-lucide="chevron-down" class="w-4 h-4 shrink-0 transition-transform duration-200"></i>
+                <span class="toggle-chevron inline-flex transition-transform duration-200"><i data-lucide="chevron-down" class="w-4 h-4 shrink-0"></i></span>
               </button>
               <div id="wallet-kids-plaza-details" class="hidden pt-3 space-y-2 text-[13px] text-slate-600 dark:text-slate-300">
                 <div>• <strong>Voucher Entry:</strong> Present mobile QR/PDF voucher to skip the 1F ticket counter line (last entry 4:15 PM; same-day re-entry allowed with stub).</div>
@@ -396,7 +396,7 @@
                 <span class="font-mono font-bold text-rose-600 dark:text-rose-400">~S$840 / ~¥103,500</span>
               </div>
               <p class="text-[12px] text-slate-600 dark:text-slate-300 leading-snug">
-                Primary Visa for 95%+ of spend (USJ dining/merch, LEGOLAND online, PARCO/Hands, Daimaru/ABC-Mart, restaurants, 7-Eleven, ICOCA top-ups). Select JPY at terminals. Carry passport for 10% tax-free on ¥5,500+.
+                Primary Visa for 95%+ of spend (USJ dining/merch, LEGOLAND online, PARCO/Hands, Daimaru/ABC-Mart, MontBell, restaurants, 7-Eleven, ICOCA top-ups). Select JPY at terminals. Carry passport for 10% tax-free on ¥5,500+.
               </p>
             </div>
 
@@ -429,31 +429,39 @@
           <div>
             <button onclick="toggleDetails('wallet-budget-breakdown', this)" class="w-full pt-2.5 border-t border-stone-100 dark:border-slate-800 flex items-center justify-between text-left text-xs font-medium text-slate-500 hover:text-slate-900 dark:hover:text-white transition">
               <span class="text-left">View Category Breakdown</span>
-              <i data-lucide="chevron-down" class="w-4 h-4 shrink-0 transition-transform duration-200"></i>
+              <span class="toggle-chevron inline-flex transition-transform duration-200"><i data-lucide="chevron-down" class="w-4 h-4 shrink-0"></i></span>
             </button>
             <div id="wallet-budget-breakdown" class="hidden pt-3 space-y-2.5 text-[12.5px] text-slate-600 dark:text-slate-300">
               <div class="flex items-start justify-between gap-2 border-b border-stone-100 dark:border-slate-800/60 pb-2">
                 <div>
                   <div class="font-bold text-slate-900 dark:text-white">Food, Seafood & Konbini</div>
-                  <div class="text-[11.5px] text-slate-500">Day 1 Kuromon (¥8k–11k), Day 3 USJ dining (¥8.5k–11.5k), sit-down meals & 7-Eleven</div>
+                  <div class="text-[11.5px] text-slate-500">Day 2 Kuromon breakfast (¥8k–11k), Day 3 USJ dining (¥8.5k–11.5k), sit-down meals & Onigiri Gorichan</div>
                 </div>
                 <div class="font-mono font-semibold text-right shrink-0">¥42k–54k<br><span class="text-[11px] text-slate-400">~S$340–437</span></div>
               </div>
 
               <div class="flex items-start justify-between gap-2 border-b border-stone-100 dark:border-slate-800/60 pb-2">
                 <div>
-                  <div class="font-bold text-slate-900 dark:text-white">Ethan's White Leather P1 Shoes</div>
-                  <div class="text-[11.5px] text-slate-500">ASICS SUKU²/Laserbeam, MoonStar, Haruta Kids (Daimaru 9F / ABC-Mart; 10% tax-free)</div>
+                  <div class="font-bold text-slate-900 dark:text-white">Ethan's White PU Leather P1 Shoes</div>
+                  <div class="text-[11.5px] text-slate-500">ASICS Kids LAZERBEAM MM-MG White (1154A198-200) at ABC-Mart Grand Stage Shinsaibashi (10% tax-free at ¥5,500+)</div>
                 </div>
-                <div class="font-mono font-semibold text-right shrink-0">¥6.5k–11k<br><span class="text-[11px] text-slate-400">~S$53–89</span></div>
+                <div class="font-mono font-semibold text-right shrink-0">¥5k–6k<br><span class="text-[11px] text-slate-400">~S$41–49</span></div>
               </div>
 
               <div class="flex items-start justify-between gap-2 border-b border-stone-100 dark:border-slate-800/60 pb-2">
                 <div>
                   <div class="font-bold text-slate-900 dark:text-white">Automated Pop-Up Card Holder</div>
-                  <div class="text-[11.5px] text-slate-500">Hands at Shinsaibashi PARCO 9F–11F (OGON Slider ~¥5,940 / Secrid Cardprotector)</div>
+                  <div class="text-[11.5px] text-slate-500">OGON Slider Card Case at Hands (Shinsaibashi PARCO 9F–11F; 10% tax-free eligible)</div>
                 </div>
-                <div class="font-mono font-semibold text-right shrink-0">¥6k–16k<br><span class="text-[11px] text-slate-400">~S$49–130</span></div>
+                <div class="font-mono font-semibold text-right shrink-0">¥5,940<br><span class="text-[11px] text-slate-400">~S$48</span></div>
+              </div>
+
+              <div class="flex items-start justify-between gap-2 border-b border-stone-100 dark:border-slate-800/60 pb-2">
+                <div>
+                  <div class="font-bold text-slate-900 dark:text-white">Montbell U.L. Thermawrap Jacket (#1101539)</div>
+                  <div class="text-[11.5px] text-slate-500">MontBell @ Namba City South Bldg B1F (10% tax-free with physical passport)</div>
+                </div>
+                <div class="font-mono font-semibold text-right shrink-0">¥17,050<br><span class="text-[11px] text-slate-400">~S$138</span></div>
               </div>
 
               <div class="flex items-start justify-between gap-2 border-b border-stone-100 dark:border-slate-800/60 pb-2">
@@ -482,7 +490,7 @@
 
               <div class="flex items-start justify-between gap-2 pt-1 font-semibold text-emerald-600 dark:text-emerald-400">
                 <div>Unallocated Cushion</div>
-                <div class="font-mono text-right">~S$60–S$360<br><span class="text-[11px] opacity-80">(~¥7,500–¥44,500)</span></div>
+                <div class="font-mono text-right">~S$53–S$233<br><span class="text-[11px] opacity-80">(~¥6,500–¥28,800)</span></div>
               </div>
             </div>
           </div>
@@ -580,11 +588,11 @@
           <div class="space-y-2.5">
             <div class="relative">
               <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
-              <input id="hours-search-input" oninput="renderHoursList()" type="text" placeholder="Search venue (e.g. Kids Plaza, Kuromon, Book Forest)..." class="w-full pl-10 pr-4 py-2.5 rounded-2xl bg-white dark:bg-slate-900 shadow-editorial dark:border dark:border-slate-800 text-xs text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-rose-500/30" />
+              <input id="hours-search-input" oninput="renderHoursList()" type="text" placeholder="Search venue (e.g. Kids Plaza, Kuromon, MontBell, Book Forest)..." class="w-full pl-10 pr-4 py-2.5 rounded-2xl bg-white dark:bg-slate-900 shadow-editorial dark:border dark:border-slate-800 text-xs text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-rose-500/30" />
             </div>
 
             <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
-              <button onclick="setHoursFilter('all')" data-hfilter="all" class="hours-pill px-3 py-1.5 rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs font-semibold shrink-0">All (9)</button>
+              <button onclick="setHoursFilter('all')" data-hfilter="all" class="hours-pill px-3 py-1.5 rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs font-semibold shrink-0">All (10)</button>
               <button onclick="setHoursFilter('mon')" data-hfilter="mon" class="hours-pill px-3 py-1.5 rounded-full bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 shadow-editorial text-xs font-medium shrink-0">Open Mon 14</button>
               <button onclick="setHoursFilter('wed')" data-hfilter="wed" class="hours-pill px-3 py-1.5 rounded-full bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 shadow-editorial text-xs font-medium shrink-0">Open Wed 16</button>
               <button onclick="setHoursFilter('night')" data-hfilter="night" class="hours-pill px-3 py-1.5 rounded-full bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 shadow-editorial text-xs font-medium shrink-0">Illuminations</button>
@@ -609,7 +617,7 @@
           </div>
 
           <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
-            <button onclick="setMapFilter('all')" data-mfilter="all" class="map-pill px-3 py-1.5 rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs font-semibold shrink-0">All Legs (27)</button>
+            <button onclick="setMapFilter('all')" data-mfilter="all" class="map-pill px-3 py-1.5 rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs font-semibold shrink-0">All Legs (29)</button>
             <button onclick="setMapFilter('hub')" data-mfilter="hub" class="map-pill px-3 py-1.5 rounded-full bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 shadow-editorial text-xs font-medium shrink-0">Hotel & Konbini</button>
             <button onclick="setMapFilter('day1')" data-mfilter="day1" class="map-pill px-3 py-1.5 rounded-full bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 shadow-editorial text-xs font-medium shrink-0">Day 1</button>
             <button onclick="setMapFilter('day2')" data-mfilter="day2" class="map-pill px-3 py-1.5 rounded-full bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 shadow-editorial text-xs font-medium shrink-0">Day 2</button>
@@ -831,7 +839,7 @@
     }
 
     // ========================================================
-    // 1. COMPLETE 5-DAY ITINERARY DATA (WITH EMBEDDED PHRASE IDS)
+    // 1. COMPLETE 5-DAY ITINERARY DATA (UPDATED MEALS + SHOPPING + PHRASES)
     // ========================================================
     // === ITINERARY_DAYS_START ===
     const ITINERARY_DAYS = [
@@ -840,7 +848,7 @@
         pillDate: 'Dec 13',
         pillDay: 'Sun • Arrival',
         shortDate: 'Sun, Dec 13',
-        fullTitle: 'Sun, Dec 13 — Arrival, Kuromon Lunch, Shopping & Neon Walk',
+        fullTitle: 'Sun, Dec 13 — Arrival, Shinpachi Lunch, Shopping & Neon Walk',
         area: 'Minami / Namba • Shinsaibashi',
         events: [
           {
@@ -884,30 +892,30 @@
           },
           {
             time: '1:00 PM – 2:30 PM',
-            title: 'Kuromon Market (Midday Seafood Lunch)',
-            summary: '2-minute (190 m) flat walk straight across Sakaisuji Avenue into the covered seafood arcade.',
+            title: 'Shinpachi Shokudō Nanba Nankaitōri (Charcoal-Grilled Fish Lunch)',
+            summary: '4–5 min flat walk west from Caption (12-32 Nanbasennichimae; open 7:00 AM – 11:00 PM) for charcoal-grilled fish teishoku sets.',
             phraseIds: ['tr-dining-table', 'tr-dining-kidfriendly', 'tr-dining-pay'],
             details: [
-              'Walk 2 min (190 m) straight across Sakaisuji Avenue from Caption into the covered market.',
-              'Sample freshly sliced otoro/salmon sashimi, butter-grilled scallops, king crab legs, takoyaki, wagyu skewers, and strawberries (cash/Trust Visa).'
+              'Walk 4–5 min west along Nansan-dori / Nankai-dori to Shinpachi Shokudō Nanba Nankaitōri (12-32 Nanbasennichimae, Chuo-ku; open 7:00 AM – 11:00 PM daily).',
+              'Charcoal-grilled fatty salmon belly, mackerel, steamed rice, miso soup & pickles (~¥800–¥1,200; English picture tablet ordering at every seat).'
             ],
             route: {
-              label: 'Walk: Caption → Kuromon Market (190m)',
+              label: 'Walk: Caption → Shinpachi Shokudō Nanba',
               origin: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka',
-              destination: 'Kuromon Market, Osaka',
+              destination: 'Shinpachi Shokudo Nanba Nankai-dori, 12-32 Nanbasennichimae, Chuo-ku, Osaka',
               mode: 'walking'
             }
           },
           {
             time: '2:45 PM – 5:00 PM',
-            title: 'Shinsaibashi PARCO (6F & 9F–11F) & Daimaru 9F Shopping',
-            summary: '1-stop Brown Sakaisuji subway shortcut to PARCO 6F toys, PARCO 9F–11F Hands card holder & Daimaru 9F / ABC-Mart P1 school shoes.',
+            title: 'Shinsaibashi PARCO (6F & 9F–11F) & Daimaru 9F / ABC-Mart Shopping',
+            summary: '1-stop Brown Sakaisuji subway shortcut to PARCO 6F toys, PARCO 9F–11F Hands OGON card holder & Daimaru 9F / ABC-Mart ASICS P1 shoes.',
             phraseIds: ['tr-nippombashi-exit5', 'tr-parco-crysta', 'tr-ogon-sample', 'tr-kids-shoes', 'tr-taxfree'],
             details: [
               'Subway shortcut (avoids 22-min walk): Walk 5 min to Nippombashi Station — Exit 5 (elevator), ride Osaka Metro Sakaisuji Line (BROWN — K17) northbound 1 stop (2 min) to Nagahoribashi (K16), and walk 4–5 min indoors via Crysta Nagahori into Shinsaibashi PARCO.',
               'Shinsaibashi PARCO 6F (closes 8:00 PM): LEGO® Store, SEGA STORE OSAKA, CAPCOM Store, Godzilla Store (2m statue), Donguri Republic (Ghibli) & Crayon Shin-chan Store.',
-              'Zero-Detour Stop 1 — Automated Pop-Up Card Holder (PARCO 9F–11F Hands): OGON Slider Card Case (Hands Net Japan, ¥5,940: https://hands.net/goods/3760127774044/ | OGON Official: https://www.ogondesign.com/en/collections/slider — 10% tax-free with passport) or Secrid Cardprotector (https://secrid.com/en-global/wallets/cardprotector/).',
-              'Zero-Detour Stop 2 — Pokémon DX & Ethan\'s White P1 School Shoes (Daimaru 9F / ABC-Mart Grand Stage): Cross indoor bridge to Daimaru Main Building 9F (Pokémon Center Osaka DX), Daimaru Kids\' Floor, or ABC-Mart Grand Stage on covered Shinsaibashi-Suji for ASICS SUKU² Kids (https://www.abc-mart.net/shop/e/easisk231/), ASICS Kids LAZERBEAM MM-MG White 19–23 cm (https://www.abc-mart.net/shop/g/g6867400001082/), MoonStar School Shoes (https://www.moonstar.co.jp/schoolsupplies/), or HARUTA Kids Coin Loafer #4814 (https://www.haruta-shoes.co.jp/items/01048140 | Kids Lineup: https://www.haruta-shoes.co.jp/items?lcc=10).',
+              'Zero-Detour Stop 1 — Automated Pop-Up Card Holder (PARCO 9F–11F Hands): OGON Slider Card Case (Hands Net Japan, ¥5,940: https://hands.net/goods/3760127774044/ | OGON Official: https://www.ogondesign.com/en/collections/slider — 10% tax-free with passport).',
+              'Zero-Detour Stop 2 — Pokémon DX & Ethan\'s White PU Leather P1 School Shoes (Daimaru 9F & ABC-Mart Grand Stage): Cross indoor bridge to Daimaru Main Building 9F (Pokémon Center Osaka DX), then step onto covered Shinsaibashi-Suji to ABC-Mart Grand Stage for ASICS Kids LAZERBEAM MM-MG (White, Model 1154A198-200, 19–23 cm): https://www.abc-mart.net/shop/g/g6867400001082/.',
               'Optional 3:30 PM Pit Stop: Check-in opens at 3:00 PM—swing by Caption to pick up room key, drop bags & put on heavier coats before dusk.'
             ],
             route: {
@@ -925,12 +933,13 @@
           },
           {
             time: '5:00 PM – 7:30 PM',
-            title: 'Dotonbori Canal, Midosuji Lights & Early Dinner',
-            summary: 'Ebisu Bridge Glico sign (5:00–5:45 PM), Midosuji Boulevard ginkgo lights (5:45–6:30 PM) & casual dinner.',
-            phraseIds: ['tr-dining-table', 'tr-dining-kidfriendly', 'tr-dining-pay', 'tr-taxi-hotel'],
+            title: 'Dotonbori Canal, Midosuji Lights, MontBell @ Namba City & Dinner',
+            summary: 'Ebisu Bridge Glico sign (5:00–5:45 PM), Midosuji lights (5:45–6:30 PM), Montbell jacket (#1101539) at Namba City B1F & early dinner.',
+            phraseIds: ['tr-taxfree', 'tr-dining-table', 'tr-dining-kidfriendly', 'tr-dining-pay', 'tr-taxi-hotel'],
             details: [
               '5:00 PM – 5:45 PM: Walk to Ebisu Bridge (Dotonbori Canal) for the Glico Running Man sign and giant moving crab.',
               '5:45 PM – 6:30 PM: Step one block west onto Midosuji Boulevard (ginkgo tree illuminations 5:00 PM – 1:00 AM).',
+              'Zero-Detour Stop 3 — MontBell @ Namba City (South Bldg B1F, Open 11:00 AM – 9:00 PM): Pick up Montbell U.L. Thermawrap Jacket Men\'s (SKU #1101539, ~¥17,050, 10% tax-free with physical passport): https://www.montbell.com/jp/en/products/detail/1101539 (try Japan Size L or XL over your Mango wool quarter-zip).',
               '6:30 PM – 7:30 PM: Casual dinner in Dotonbori/Namba, then 7–10 min walk back to Caption.'
             ],
             route: {
@@ -940,8 +949,8 @@
               mode: 'walking'
             },
             secondaryRoute: {
-              label: 'Walk: Dotonbori → Caption Hotel',
-              origin: 'Dotonbori Glico Sign, Osaka',
+              label: 'Walk: MontBell @ Namba City → Caption Hotel',
+              origin: 'Namba City South Building, Osaka',
               destination: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka',
               mode: 'walking'
             }
@@ -953,18 +962,24 @@
         pillDate: 'Dec 14',
         pillDay: 'Mon • LEGO Bay',
         shortDate: 'Mon, Dec 14',
-        fullTitle: 'Mon, Dec 14 — Talk Shop Breakfast & Waterfront LEGO Day',
+        fullTitle: 'Mon, Dec 14 — Kuromon Market Breakfast & Waterfront LEGO Day',
         area: 'Osaka Bay (Brown Sakaisuji → Green Chuo Line)',
         events: [
           {
-            time: '8:30 AM – 10:30 AM',
-            title: 'Unhurried Breakfast at Talk Shop (Caption by Hyatt 1F)',
-            summary: 'Right downstairs in Caption 1F (open 7:00 AM – 11:00 AM; zero walking).',
-            phraseIds: ['tr-dining-table', 'tr-dining-kidfriendly'],
+            time: '9:00 AM – 10:45 AM',
+            title: 'Breakfast Grazing at Kuromon Market',
+            summary: '2-minute (190 m) flat walk straight across Sakaisuji Avenue from Caption (stalls open from 9:00 AM).',
+            phraseIds: ['tr-dining-table', 'tr-dining-kidfriendly', 'tr-dining-pay'],
             details: [
-              'Located on the ground floor of Caption by Hyatt (open 7:00 AM – 11:00 AM).',
-              'Breakfast plates with fries, fruit, coffee, and Osaka nikusui soup.'
-            ]
+              'Walk 2 min (190 m) straight across Sakaisuji Avenue from Caption into the covered arcade (stalls open from 9:00 AM).',
+              'Freshly sliced otoro/salmon sashimi, butter-grilled scallops, king crab legs, takoyaki, wagyu skewers, tamagoyaki, and strawberries eaten at stall counters or the indoor rest area (cash/Trust Visa).'
+            ],
+            route: {
+              label: 'Walk: Caption → Kuromon Market (190m)',
+              origin: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka',
+              destination: 'Kuromon Market, Osaka',
+              mode: 'walking'
+            }
           },
           {
             time: '11:30 AM – 12:15 PM',
@@ -1040,41 +1055,42 @@
         pillDate: 'Dec 15',
         pillDay: 'Tue • USJ Day',
         shortDate: 'Tue, Dec 15',
-        fullTitle: 'Tue, Dec 15 — Yayoi-ken Breakfast & USJ Express Pass 5',
+        fullTitle: 'Tue, Dec 15 — Komeda\'s Coffee Breakfast & USJ Express Pass 5',
         area: 'Sakurajima / Bay (Hanshin Blue → JR Navy Blue)',
         isUsjDay: true,
         events: [
           {
             time: '8:15 AM – 9:15 AM',
-            title: 'Relaxed Breakfast at Yayoi-ken Nipponbashi Branch',
-            summary: '3 min walk from Caption (1-21-23 Nipponbashi; open 24h) — warm Japanese breakfast sets before our 9:30 AM train.',
-            phraseIds: ['tr-dining-table', 'tr-dining-kidfriendly'],
+            title: 'Relaxed Breakfast at Komeda\'s Coffee Namba CITY',
+            summary: 'Namba CITY Main Bldg 1F (~5–6 min flat walk west on Nansan-dori; opens 7:00 AM) — complimentary buttered toast & egg/ogura set with any drink.',
+            phraseIds: ['tr-dining-table', 'tr-dining-kidfriendly', 'tr-dining-pay'],
             details: [
-              'Address: 1-21-23 Nipponbashi (3 min flat walk from Caption; open 24 hours).',
-              'Warm Japanese breakfast sets with grilled salmon, rice, egg & miso soup (~¥500–¥800; English ticket machine).'
+              'Location: Namba CITY Main Building 1F, 5-1-60 Namba, Chuo-ku (~5–6 min flat walk west from Caption along Nansan-dori; open 7:00 AM – 10:00 PM daily).',
+              'Morning Service (before 11:00 AM): Order any drink (coffee, hot milk, or juice) to receive complimentary thick-cut buttered toast paired with boiled egg, egg salad, or ogura red bean paste, plus kid-friendly egg/ham sandwiches (~¥500–¥900; English menu, plush booth seating).',
+              'Transit shortcut to USJ: From Namba CITY, walk 1–2 min straight into Osaka-Namba Station (Hanshin Namba Line — BLUE "HS") or Kintetsu-Nippombashi Station for your 9:30 AM train to Nishikujo.'
             ],
             route: {
-              label: 'Walk: Caption → Yayoi-ken Nipponbashi',
+              label: 'Walk: Caption → Komeda\'s Coffee Namba CITY',
               origin: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka',
-              destination: 'Yayoi-ken Nipponbashi, 1-21-23 Nipponbashi, Chuo-ku, Osaka',
+              destination: 'Komeda\'s Coffee Namba CITY, 5-1-60 Namba, Chuo-ku, Osaka',
               mode: 'walking'
             }
           },
           {
             time: '9:30 AM – 10:15 AM',
             title: 'Step-by-Step Train to Universal City (45 min buffer)',
-            summary: 'Nippombashi Exit 5 → Kintetsu/Hanshin Blue Line (5 stops to Nishikujo) → Tap out/in JR Platform 3 Navy Blue Line (2 stops to Universal City).',
+            summary: 'Osaka-Namba / Kintetsu-Nippombashi → Hanshin Blue Line to Nishikujo → Tap out/in JR Platform 3 Navy Blue Line (2 stops to Universal City).',
             phraseIds: ['tr-nippombashi-exit5', 'tr-usj-nishikujo-check', 'tr-nishikujo-jr3', 'tr-yoji'],
             details: [
-              'Walk 5 min to Nippombashi Station — Exit 5 (elevator) and follow underground signs to Kintetsu-Nippombashi Station (RED "A" / through-service onto Hanshin Namba Line — BLUE "HS").',
-              'Board a westbound train bound for Amagasaki (尼崎) or Kobe-Sannomiya (神戸三宮) — skip trains ending at Osaka-Namba. Ride 5 stops (~13 min) to Nishikujo (HS 45).',
+              'Shortcut from Namba CITY: Walk 1–2 min into Osaka-Namba Station (Hanshin Namba Line — BLUE "HS", 4 stops / ~10 min to Nishikujo) OR walk 5 min from hotel to Kintetsu-Nippombashi Station (5 stops / ~13 min).',
+              'Board a westbound train bound for Amagasaki (尼崎) or Kobe-Sannomiya (神戸三宮) — skip trains ending at Osaka-Namba. Ride to Nishikujo (HS 45).',
               'Tap out of Hanshin gates at Nishikujo, follow "JR Lines / JR線のりば" signs (1–2 min walk), and tap in at JR Nishikujo.',
               'Go to Platform 3 for JR Yumesaki Line / Sakurajima Line (NAVY BLUE "P") bound for Sakurajima (桜島) / Universal City — ride 2 stops (5 min) to Universal City.',
               'Exit Universal City main gate, turn left, and walk 5–10 min along Universal CityWalk to USJ security.'
             ],
             route: {
-              label: 'Transit: Kintetsu-Nippombashi → Universal City',
-              origin: 'Kintetsu-Nippombashi Station, Osaka',
+              label: 'Transit: Osaka-Namba → Universal City',
+              origin: 'Osaka-Namba Station, Osaka',
               destination: 'Universal City Station, Osaka',
               mode: 'transit'
             },
@@ -1253,42 +1269,35 @@
         pillDate: 'Dec 17',
         pillDay: 'Thu • Fly Home',
         shortDate: 'Thu, Dec 17',
-        fullTitle: 'Thu, Dec 17 — 8:00 AM Checkout & 11:30 AM Flight Home (TR 881)',
+        fullTitle: 'Thu, Dec 17 — 8:00 AM Checkout, Onigiri Gorichan & 11:30 AM Flight Home',
         area: 'Namba → KIX T1 → SIN',
         events: [
           {
-            time: '7:25 AM – 7:55 AM',
-            title: 'Morning Konbini Breakfast Run (7-Eleven Nipponbashi 3-chome)',
-            summary: '3–4 min (260 m) flat walk south on Sakaisuji Ave; eat upstairs at your room table.',
-            phraseIds: ['tr-dining-pay', 'tr-pharmacy-help'],
-            details: [
-              'Walk 3–4 min (260 m) south down Sakaisuji Ave to 7-Eleven Osaka Nipponbashi 3-chome (open 24h) for coffee, pastries & onigiri.',
-              'Eat upstairs at your room table (outside food is not permitted in Caption\'s 1F lounge).'
-            ],
-            route: {
-              label: 'Walk: Caption → 7-Eleven Nipponbashi 3-chome',
-              origin: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka',
-              destination: '7-Eleven Osaka Nipponbashi 3-chome, Osaka',
-              mode: 'walking'
-            }
-          },
-          {
-            time: '8:00 AM – 9:09 AM',
-            title: 'Prompt 8:00 AM Checkout → 8:30 AM Nankai Rapi:t β to KIX T1',
-            summary: 'Check out 8:00 AM sharp → walk 400 m west on Nansan-dori to Nankai Namba South Exit elevator up to 3F North Gate → 8:30 AM Rapi:t β.',
-            phraseIds: ['tr-namba-3f-rapit', 'tr-rapit-counter', 'tr-yoji'],
+            time: '8:00 AM – 8:30 AM',
+            title: 'Prompt 8:00 AM Checkout & Breakfast at Onigiri Gorichan (3F North Gate)',
+            summary: 'Check out 8:00 AM sharp → walk 400 m west on Nansan-dori to Nankai Namba 3F North Gate → warm hand-formed onigiri & miso soup before 8:30 AM Rapi:t.',
+            phraseIds: ['tr-namba-3f-rapit', 'tr-rapit-counter', 'tr-dining-pay', 'tr-yoji'],
             details: [
               'Check out of Caption by Hyatt Namba Osaka at 8:00 AM sharp.',
               'Walk 400 m (6–7 min flat with two 20 kg bags) straight west down Nansan-dori to Nankai Namba Station — South Exit (1F elevator up to 3F North Ticket Gate).',
-              'Board the 8:30 AM Nankai Rapi:t β (weekday schedule), arriving directly at Kansai Airport Station (Terminal 1) at 9:09 AM (backup: 8:15 AM Airport Express arrives 9:00 AM).'
+              'Tap into the 3F North Ticket Gate and stop at Onigiri Gorichan Nankai Namba Station (inside 3F North Gate; open 7:30 AM – 9:00 PM daily) for warm, freshly hand-formed rice balls (grilled salmon, mentaiko, soy-marinated egg yolk) and hot pork miso soup (tonjiru) to eat at the counter or onboard the 8:30 AM Rapi:t β.'
             ],
             route: {
               label: 'Walk: Caption → Nankai Namba South Exit (400m)',
               origin: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka',
               destination: 'Nankai Namba Station, Osaka',
               mode: 'walking'
-            },
-            secondaryRoute: {
+            }
+          },
+          {
+            time: '8:30 AM – 9:09 AM',
+            title: 'Nankai Rapi:t β Limited Express to KIX Terminal 1',
+            summary: 'Board the 8:30 AM Nankai Rapi:t β (weekday schedule), arriving directly at Kansai Airport Station (Terminal 1) at 9:09 AM.',
+            phraseIds: ['tr-rapit-counter', 'tr-yoji'],
+            details: [
+              'Board the 8:30 AM Nankai Rapi:t β (weekday schedule), arriving directly at Kansai Airport Station (Terminal 1) at 9:09 AM (backup: 8:15 AM Airport Express arrives 9:00 AM).'
+            ],
+            route: {
               label: 'Transit: Nankai Namba → KIX T1',
               origin: 'Nankai Namba Station, Osaka',
               destination: 'Kansai International Airport Terminal 1, Osaka',
@@ -1577,8 +1586,9 @@
 
     // 5. GUIDE -> VENUE OPEN HOURS ONLY (NO CLOSED LABELS)
     const VENUE_HOURS = [
-      { name: 'Kuromon Market', hours: 'Daily 9:00 AM – 6:00 PM (individual stalls vary; most close 5:00–5:30 PM)', cutoff: 'Best window: 9:00 AM – 2:00 PM', status: 'Open daily', tags: ['mon', 'wed'], nuance: 'Free entry; arrive at 1:00 PM Sunday for midday seafood grazing.' },
+      { name: 'Kuromon Market', hours: 'Daily 9:00 AM – 6:00 PM (individual stalls vary; most close 5:00–5:30 PM)', cutoff: 'Best window: 9:00 AM – 2:00 PM', status: 'Open daily', tags: ['mon', 'wed'], nuance: 'Free entry; arrive at 9:00 AM Mon, Dec 14 for breakfast grazing.' },
       { name: 'Shinsaibashi PARCO (6F) & Daimaru (9F)', hours: 'Retail: 10:00 AM – 8:00 PM | Dining floors: 11:00 AM – 10:00/11:00 PM', cutoff: 'Retail doors shut promptly at 8:00 PM', status: 'Open daily', tags: ['mon', 'wed'], nuance: 'Indoor & heated; 6F PARCO houses LEGO, SEGA, Godzilla, CAPCOM, Ghibli & Shin-chan; 9F Daimaru has Pokémon Center DX.' },
+      { name: 'MontBell @ Namba City (South Bldg B1F)', hours: 'Daily 11:00 AM – 9:00 PM', cutoff: 'Retail doors close at 9:00 PM', status: 'Open daily', tags: ['mon', 'wed'], nuance: 'Connected to Nankai Namba Station (400 m from Caption); 10% tax-free with physical passport for Montbell U.L. Thermawrap Jacket Men\'s (#1101539, ~¥17,050).' },
       { name: 'Midosuji Boulevard Illuminations', hours: 'Nightly 5:00 PM – 1:00 AM (Nov 3 – Dec 31, 2026)', cutoff: 'Lights stay on past midnight', status: 'Open nightly', tags: ['mon', 'wed', 'night'], nuance: 'Free; 4 km of glowing ginkgo trees right beside Shinsaibashi-Suji.' },
       { name: 'LEGOLAND Discovery Center Osaka', hours: 'Mon–Fri: 10:00 AM – 6:00 PM | Sat–Sun: 10:00 AM – 7:00 PM', cutoff: 'Last entry: 4:00 PM on weekdays (3-hour timed stay limit)', status: 'Open Mon, Dec 14', tags: ['mon', 'wed'], nuance: 'Online timed ticket required in advance. Adults can only enter with a child. Weekday entries after 2:00 PM save ~20% online.' },
       { name: 'Universal Studios Japan (USJ)', hours: '9:00 AM – 9:00 PM (gates often open 15–30 min early)', cutoff: 'Evening Christmas show at Gramercy Park starts ~5:30 PM', status: 'Open Tue, Dec 15', tags: ['mon', 'wed'], nuance: 'BOOKED (Klook): 1-Day Studio Passes (USJ-P1X000000JNPMM / JNPMN) + 2x Express Pass 5: Race & Minion Special (USJ-P1X000000102MV / 102MW). Timed slots: 11:20–12:20 Super Nintendo World™, 11:20–11:50 Mario Kart, 15:00–15:30 Villain-Con Minion Blast + untimed Minion Mayhem & JAWS.' },
@@ -1588,7 +1598,7 @@
       { name: 'OSAKA Hikari-Renaissance (Nakanoshima)', hours: 'Nightly 5:00 PM – 10:00 PM (Dec 11 – Dec 25, 2026)', cutoff: 'Lights turn on at 5:00 PM', status: 'Open nightly', tags: ['mon', 'wed', 'night'], nuance: 'Free waterfront light installations right outside Book Forest / Festival Plaza on Wed, Dec 16.' }
     ];
 
-    // 6. GUIDE -> ALL 27 DOOR-TO-DOOR GOOGLE MAPS ROUTES
+    // 6. GUIDE -> ALL 29 DOOR-TO-DOOR GOOGLE MAPS ROUTES
     const ALL_ROUTES = [
       { day: 'hub', dayLabel: 'Hotel Hub', mode: 'walking', time: '6–8m (400m)', title: 'Nankai Namba South Exit ⇄ Caption by Hyatt', origin: 'Nankai Namba Station, Osaka', destination: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka', notes: 'South Exit (南口) 1F street-level elevator onto Nansan-dori; flat walk east across Sakaisuji Ave.' },
       { day: 'hub', dayLabel: 'Hotel Hub', mode: 'walking', time: '3–4m (260m)', title: 'Caption by Hyatt → 7-Eleven Nipponbashi 3-chome', origin: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka', destination: '7-Eleven Osaka Nipponbashi 3-chome, Osaka', notes: '24-hour konbini straight south on Sakaisuji Ave.' },
@@ -1596,20 +1606,21 @@
 
       { day: 'day1', dayLabel: 'Sun, Dec 13', mode: 'transit', time: '39m', title: 'KIX Terminal 1 → Nankai Namba Station', origin: 'Kansai International Airport Terminal 1, Osaka', destination: 'Nankai Namba Station, Osaka', notes: 'Sunday/Holiday Nankai Rapi:t β at 11:35 AM or 12:05 PM Rapi:t α (¥1,490 adult; Ethan free on lap).' },
       { day: 'day1', dayLabel: 'Sun, Dec 13', mode: 'walking', time: '6–8m (400m)', title: 'Nankai Namba South Exit → Caption by Hyatt', origin: 'Nankai Namba Station, Osaka', destination: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka', notes: 'South Exit (南口) 1F elevator onto Nansan-dori; flat walk east to hotel.' },
-      { day: 'day1', dayLabel: 'Sun, Dec 13', mode: 'walking', time: '2m (190m)', title: 'Caption by Hyatt → Kuromon Market', origin: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka', destination: 'Kuromon Market, Osaka', notes: 'Cross Sakaisuji Ave straight into the covered seafood arcade.' },
+      { day: 'day1', dayLabel: 'Sun, Dec 13', mode: 'walking', time: '4–5m', title: 'Caption by Hyatt → Shinpachi Shokudō Nanba Nankaitōri', origin: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka', destination: 'Shinpachi Shokudo Nanba Nankai-dori, 12-32 Nanbasennichimae, Chuo-ku, Osaka', notes: '1:00 PM charcoal-grilled fish teishoku lunch; open 7:00 AM – 11:00 PM daily.' },
       { day: 'day1', dayLabel: 'Sun, Dec 13', mode: 'transit', time: '10m', title: 'Nippombashi Exit 5 → Shinsaibashi PARCO', origin: 'Nippombashi Station, Osaka', destination: 'Shinsaibashi PARCO, Osaka', notes: 'Brown Sakaisuji Line 1 stop north to Nagahoribashi (K16) → Crysta Nagahori indoor walk into PARCO.' },
       { day: 'day1', dayLabel: 'Sun, Dec 13', mode: 'walking', time: '10m', title: 'Shinsaibashi PARCO → Caption Hotel (Pit Stop)', origin: 'Shinsaibashi PARCO, Osaka', destination: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka', notes: 'Optional 3:30 PM stop for room key & coats.' },
       { day: 'day1', dayLabel: 'Sun, Dec 13', mode: 'walking', time: '7–8m', title: 'Caption by Hyatt → Dotonbori Glico Sign', origin: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka', destination: 'Dotonbori Glico Sign, Ebisu Bridge, Osaka', notes: '5:00 PM sunset neon canal walk.' },
       { day: 'day1', dayLabel: 'Sun, Dec 13', mode: 'walking', time: '3m', title: 'Dotonbori Canal → Midosuji Illuminations', origin: 'Dotonbori Glico Sign, Osaka', destination: 'Midosuji Boulevard, Shinsaibashi, Osaka', notes: '4 km of glowing ginkgo trees lit 5:00 PM – 1:00 AM.' },
-      { day: 'day1', dayLabel: 'Sun, Dec 13', mode: 'walking', time: '8–10m', title: 'Dotonbori / Midosuji → Caption by Hyatt', origin: 'Dotonbori, Osaka', destination: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka', notes: 'Walk back to Caption by 7:30–8:00 PM.' },
+      { day: 'day1', dayLabel: 'Sun, Dec 13', mode: 'walking', time: '6m (400m)', title: 'MontBell @ Namba City (South Bldg B1F) → Caption', origin: 'Namba City South Building, Osaka', destination: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka', notes: 'Pick up Montbell U.L. Thermawrap Jacket (#1101539), then walk 400 m east to Caption.' },
 
+      { day: 'day2', dayLabel: 'Mon, Dec 14', mode: 'walking', time: '2m (190m)', title: 'Caption by Hyatt → Kuromon Market (Breakfast)', origin: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka', destination: 'Kuromon Market, Osaka', notes: '9:00 AM seafood breakfast grazing; cross Sakaisuji Ave straight into the covered arcade.' },
       { day: 'day2', dayLabel: 'Mon, Dec 14', mode: 'walking', time: '5m (300m)', title: 'Caption by Hyatt → Nippombashi Exit 5', origin: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka', destination: 'Nippombashi Station, Osaka', notes: 'Exit 5 (or Higashi / East Gate elevator) for Brown Sakaisuji Line.' },
       { day: 'day2', dayLabel: 'Mon, Dec 14', mode: 'transit', time: '18m', title: 'Nippombashi → Osakako Station (Bay)', origin: 'Nippombashi Station, Osaka', destination: 'Osakako Station, Osaka', notes: 'Brown Sakaisuji Line 1 stop north (K15) → Green Chuo Line 7 stops west to Osakako (C11) Exit 1 elevator.' },
       { day: 'day2', dayLabel: 'Mon, Dec 14', mode: 'walking', time: '5–8m', title: 'Osakako Exit 1 → LEGOLAND / Tempozan', origin: 'Osakako Station, Osaka', destination: 'LEGOLAND Discovery Center Osaka, Tempozan Marketplace', notes: 'Elevator at Exit 1; walk north into Tempozan Marketplace 2F/3F.' },
       { day: 'day2', dayLabel: 'Mon, Dec 14', mode: 'transit', time: '25m', title: 'Osakako Exit 1 → Nippombashi Exit 5', origin: 'Osakako Station, Osaka', destination: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka', notes: 'Green Chuo Line eastbound (7 stops to C17) → Brown Sakaisuji Line southbound (1 stop to K17 Exit 5).' },
 
-      { day: 'day3', dayLabel: 'Tue, Dec 15', mode: 'walking', time: '3m', title: 'Caption → Yayoi-ken Nipponbashi (Breakfast)', origin: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka', destination: 'Yayoi-ken Nipponbashi, 1-21-23 Nipponbashi, Chuo-ku, Osaka', notes: '8:15 AM warm Japanese breakfast sets before 9:30 AM USJ train.' },
-      { day: 'day3', dayLabel: 'Tue, Dec 15', mode: 'transit', time: '20m', title: 'Kintetsu-Nippombashi → Universal City Station', origin: 'Kintetsu-Nippombashi Station, Osaka', destination: 'Universal City Station, Osaka', notes: 'Hanshin Blue Line westbound (5 stops to Nishikujo) → Tap out/in JR Platform 3 Navy Blue Line (2 stops).' },
+      { day: 'day3', dayLabel: 'Tue, Dec 15', mode: 'walking', time: '5–6m', title: 'Caption → Komeda\'s Coffee Namba CITY (Breakfast)', origin: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka', destination: 'Komeda\'s Coffee Namba CITY, 5-1-60 Namba, Chuo-ku, Osaka', notes: '8:15 AM morning service (opens 7:00 AM); 1–2 min walk into Osaka-Namba Station after.' },
+      { day: 'day3', dayLabel: 'Tue, Dec 15', mode: 'transit', time: '20m', title: 'Osaka-Namba / Kintetsu-Nippombashi → Universal City', origin: 'Osaka-Namba Station, Osaka', destination: 'Universal City Station, Osaka', notes: 'Hanshin Blue Line westbound (4–5 stops to Nishikujo) → Tap out/in JR Platform 3 Navy Blue Line (2 stops).' },
       { day: 'day3', dayLabel: 'Tue, Dec 15', mode: 'walking', time: '5–10m', title: 'Universal City Station → USJ Gates', origin: 'Universal City Station, Osaka', destination: 'Universal Studios Japan, Osaka', notes: 'Exit main gate, turn left, walk through Universal CityWalk.' },
       { day: 'day3', dayLabel: 'Tue, Dec 15', mode: 'transit', time: '25m', title: 'Universal City → Kintetsu-Nippombashi Exit 5', origin: 'Universal City Station, Osaka', destination: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka', notes: 'JR Navy Blue Line (2 stops to Nishikujo) → Tap out/in Hanshin Blue/Red Line toward Nara (5 stops).' },
 
@@ -1621,7 +1632,7 @@
       { day: 'day4', dayLabel: 'Wed, Dec 16', mode: 'walking', time: '5m', title: 'Art Museum → Ramen Jikon (Festival Plaza B1F)', origin: 'Nakanoshima Museum of Art, Osaka', destination: 'Nakanoshima Festival Plaza, Osaka', notes: 'Walk east along OSAKA Hikari-Renaissance waterfront lights to Festival Plaza B1F.' },
       { day: 'day4', dayLabel: 'Wed, Dec 16', mode: 'transit', time: '15m', title: 'Kitahama (Brown Line) → Nippombashi Exit 5', origin: 'Kitahama Station, Osaka', destination: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka', notes: 'Brown Sakaisuji Line 3 stops south directly to Nippombashi Exit 5 (or Red Midosuji Line from Yodoyabashi).' },
 
-      { day: 'day5', dayLabel: 'Thu, Dec 17', mode: 'walking', time: '6–7m (400m)', title: '8:00 AM Checkout: Caption → Nankai Namba South Exit', origin: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka', destination: 'Nankai Namba Station, Osaka', notes: 'Flat walk west on Nansan-dori → South Exit 1F elevator up to 3F North Ticket Gate.' },
+      { day: 'day5', dayLabel: 'Thu, Dec 17', mode: 'walking', time: '6–7m (400m)', title: '8:00 AM Checkout: Caption → Nankai Namba 3F (Onigiri Gorichan)', origin: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka', destination: 'Nankai Namba Station, Osaka', notes: 'South Exit 1F elevator up to 3F North Ticket Gate → Onigiri Gorichan breakfast inside gate.' },
       { day: 'day5', dayLabel: 'Thu, Dec 17', mode: 'transit', time: '39m', title: 'Nankai Namba → KIX T1 (8:30 AM Rapi:t β)', origin: 'Nankai Namba Station, Osaka', destination: 'Kansai International Airport Terminal 1, Osaka', notes: 'Arrives KIX T1 at 9:09 AM for 11:30 AM Scoot TR 881.' }
     ];
 
@@ -1723,7 +1734,7 @@
     }
 
     // ========================================================
-    // TAB 1: PLAN (DATES + CARRY BAR + EMBEDDED JP TRANSLATOR)
+    // TAB 1: PLAN (DATES + CARRY BAR + COLLAPSIBLE JP DROPDOWN)
     // ========================================================
     function renderDayPills() {
       const container = document.getElementById('day-pills-container');
@@ -1758,7 +1769,7 @@
       lucide.createIcons();
     }
 
-    function renderEmbeddedCardPhrases(phraseIds) {
+    function renderEmbeddedCardPhrases(phraseIds, panelId) {
       if (!Array.isArray(phraseIds) || !phraseIds.length) return '';
       const matched = phraseIds
         .map(id => TRANSLATOR_PHRASES.find(p => p.id === id))
@@ -1766,13 +1777,22 @@
       if (!matched.length) return '';
 
       return `
-        <div class="pt-1 space-y-2">
-          <div class="flex items-center justify-between">
-            <span class="text-[10.5px] font-mono font-bold uppercase tracking-wider text-amber-800 dark:text-amber-400 flex items-center gap-1">
-              <i data-lucide="languages" class="w-3 h-3"></i> Show Staff • Tap to Zoom
+        <div class="pt-1">
+          <button
+            type="button"
+            onclick="toggleDetails('${panelId}', this)"
+            class="w-full py-2.5 px-3.5 rounded-2xl bg-amber-50/80 dark:bg-slate-800/70 border border-amber-200/80 dark:border-slate-700/80 hover:border-amber-400 dark:hover:border-rose-500 flex items-center justify-between text-left transition"
+          >
+            <span class="text-xs font-semibold text-amber-900 dark:text-amber-300 flex items-center gap-1.5">
+              <i data-lucide="languages" class="w-3.5 h-3.5 text-amber-700 dark:text-amber-400 shrink-0"></i>
+              <span>Japanese phrases (${matched.length})</span>
             </span>
-          </div>
-          <div class="space-y-1.5">
+            <span class="toggle-chevron inline-flex text-amber-700 dark:text-amber-400 transition-transform duration-200">
+              <i data-lucide="chevron-down" class="w-4 h-4 shrink-0"></i>
+            </span>
+          </button>
+
+          <div id="${panelId}" class="hidden pt-2 space-y-1.5">
             ${matched.map(p => `
               <div
                 onclick="openTranslatorPhrase('${p.id}')"
@@ -1878,6 +1898,7 @@
         <div class="space-y-4">
           ${day.events.map((ev, idx) => {
             const detailId = `${day.id}-ev-${idx}`;
+            const phrasesId = `${day.id}-tr-${idx}`;
             const dirUrl1 = ev.route ? buildGMapDirUrl(ev.route.origin, ev.route.destination, ev.route.mode) : '';
             const dirUrl2 = ev.secondaryRoute ? buildGMapDirUrl(ev.secondaryRoute.origin, ev.secondaryRoute.destination, ev.secondaryRoute.mode) : '';
 
@@ -1902,12 +1923,12 @@
                   </div>
                 ` : ''}
 
-                ${renderEmbeddedCardPhrases(ev.phraseIds)}
+                ${renderEmbeddedCardPhrases(ev.phraseIds, phrasesId)}
 
                 <div class="pt-1">
                   <button onclick="toggleDetails('${detailId}', this)" class="w-full pt-2.5 border-t border-stone-100 dark:border-slate-800/80 flex items-center justify-between text-left text-xs font-medium text-slate-500 hover:text-slate-900 dark:hover:text-white transition">
                     <span>Station exits, links & essential details</span>
-                    <i data-lucide="chevron-down" class="w-4 h-4 shrink-0 transition-transform duration-200"></i>
+                    <span class="toggle-chevron inline-flex transition-transform duration-200"><i data-lucide="chevron-down" class="w-4 h-4 shrink-0"></i></span>
                   </button>
 
                   <div id="${detailId}" class="hidden pt-3 space-y-3">
@@ -1954,9 +1975,9 @@
       const panel = document.getElementById(elementId);
       if (!panel) return;
       const isHidden = panel.classList.toggle('hidden');
-      const icon = btnEl ? btnEl.querySelector('svg') : null;
-      if (icon) {
-        icon.style.transform = isHidden ? 'rotate(0deg)' : 'rotate(180deg)';
+      const chevron = btnEl ? (btnEl.querySelector('.toggle-chevron') || btnEl.querySelector('svg:last-of-type')) : null;
+      if (chevron) {
+        chevron.style.transform = isHidden ? 'rotate(0deg)' : 'rotate(180deg)';
       }
     }
 

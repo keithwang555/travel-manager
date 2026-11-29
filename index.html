@@ -839,7 +839,7 @@
     }
 
     // ========================================================
-    // 1. COMPLETE 5-DAY ITINERARY DATA (ALL MEALS + SHOPPING + PHRASES)
+    // 1. COMPLETE 5-DAY ITINERARY DATA (UPDATED MEALS + SHOPPING + PHRASES)
     // ========================================================
     // === ITINERARY_DAYS_START ===
     const ITINERARY_DAYS = [
@@ -1160,22 +1160,22 @@
         pillDate: 'Dec 16',
         pillDay: 'Wed • Play & Art',
         shortDate: 'Wed, Dec 16',
-        fullTitle: 'Wed, Dec 16 — Yayoiken Breakfast, Kids Plaza, Book Forest & Art',
+        fullTitle: 'Wed, Dec 16 — Caffè Veloce, Kids Plaza, Book Forest & Art',
         area: 'Kita / Nakanoshima (Brown Sakaisuji & Teal Keihan)',
         events: [
           {
             time: '8:15 AM – 9:15 AM',
-            title: 'Relaxed Breakfast at Yayoiken Nipponbashi',
-            summary: '~3–4 min flat walk north from Caption (1-5-13 Nipponbashi, right beside Nippombashi Station Exit 5; open 24h) — warm Japanese teishoku breakfast sets.',
-            phraseIds: ['tr-dining-table', 'tr-dining-kidfriendly', 'tr-dining-pay'],
+            title: 'Relaxed Breakfast at Caffè Veloce — Namba Nansan-dori Street',
+            summary: '~5 min flat walk west on Nansan-dori (opens 7:00 AM; English menu, sandwiches/coffee sets under ¥600).',
+            phraseIds: ['tr-dining-table', 'tr-dining-pay'],
             details: [
-              'Address: 1-5-13 Nipponbashi, Chuo-ku (~3–4 min flat walk north from Caption, right beside Nippombashi Station Exit 5; open 24 hours).',
-              'Warm Japanese teishoku breakfast sets with grilled salted salmon, tamagoyaki, miso soup & unlimited rice refills (~¥500–¥800; English touchscreen ticket machine & table seating).'
+              'Address: Marutan Bldg 1F, 2-1-18 Nambanaka (~5 min flat walk west on Nansan-dori; opens 7:00 AM).',
+              'English menu, sandwiches/toast/hotdogs & coffee sets under ¥600, spacious non-smoking seating.'
             ],
             route: {
-              label: 'Walk: Caption → Yayoiken Nipponbashi',
+              label: 'Walk: Caption → Caffè Veloce Nansan-dori',
               origin: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka',
-              destination: 'Yayoiken Nipponbashi, 1-5-13 Nipponbashi, Chuo-ku, Osaka',
+              destination: 'Caffe Veloce Namba Nansan-dori, 2-1-18 Nambanaka, Naniwa-ku, Osaka',
               mode: 'walking'
             }
           },
@@ -1279,7 +1279,7 @@
             phraseIds: ['tr-namba-3f-rapit', 'tr-rapit-counter', 'tr-dining-pay', 'tr-yoji'],
             details: [
               'Check out of Caption by Hyatt Namba Osaka at 8:00 AM sharp.',
-              'Walk 400 meters (6–7 min with two 20 kg bags) straight west down Nansan-dori to Nankai Namba Station — South Exit (1F elevator up to 3F North Ticket Gate).',
+              'Walk 400 m (6–7 min flat with two 20 kg bags) straight west down Nansan-dori to Nankai Namba Station — South Exit (1F elevator up to 3F North Ticket Gate).',
               'Tap into the 3F North Ticket Gate and stop at Onigiri Gorichan Nankai Namba Station (inside 3F North Gate; open 7:30 AM – 9:00 PM daily) for warm, freshly hand-formed rice balls (grilled salmon, mentaiko, soy-marinated egg yolk) and hot pork miso soup (tonjiru) to eat at the counter or onboard the 8:30 AM Rapi:t β.'
             ],
             route: {
@@ -1295,7 +1295,7 @@
             summary: 'Board the 8:30 AM Nankai Rapi:t β (weekday schedule), arriving directly at Kansai Airport Station (Terminal 1) at 9:09 AM.',
             phraseIds: ['tr-rapit-counter', 'tr-yoji'],
             details: [
-              'Board the 8:30 AM Nankai Rapi:t β (weekday schedule), arriving directly at Kansai Airport Station (Terminal 1) at 9:09 AM (backup: the 8:15 AM Nankai Airport Express arrives at 9:00 AM).'
+              'Board the 8:30 AM Nankai Rapi:t β (weekday schedule), arriving directly at Kansai Airport Station (Terminal 1) at 9:09 AM (backup: 8:15 AM Airport Express arrives 9:00 AM).'
             ],
             route: {
               label: 'Transit: Nankai Namba → KIX T1',
@@ -1624,7 +1624,7 @@
       { day: 'day3', dayLabel: 'Tue, Dec 15', mode: 'walking', time: '5–10m', title: 'Universal City Station → USJ Gates', origin: 'Universal City Station, Osaka', destination: 'Universal Studios Japan, Osaka', notes: 'Exit main gate, turn left, walk through Universal CityWalk.' },
       { day: 'day3', dayLabel: 'Tue, Dec 15', mode: 'transit', time: '25m', title: 'Universal City → Kintetsu-Nippombashi Exit 5', origin: 'Universal City Station, Osaka', destination: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka', notes: 'JR Navy Blue Line (2 stops to Nishikujo) → Tap out/in Hanshin Blue/Red Line toward Nara (5 stops).' },
 
-      { day: 'day4', dayLabel: 'Wed, Dec 16', mode: 'walking', time: '3–4m', title: 'Caption → Yayoiken Nipponbashi (Breakfast)', origin: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka', destination: 'Yayoiken Nipponbashi, 1-5-13 Nipponbashi, Chuo-ku, Osaka', notes: '3–4 min flat walk north right beside Nippombashi Station Exit 5; open 24 hours.' },
+      { day: 'day4', dayLabel: 'Wed, Dec 16', mode: 'walking', time: '5m', title: 'Caption → Caffè Veloce Nansan-dori (Breakfast)', origin: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka', destination: 'Caffe Veloce Namba Nansan-dori, 2-1-18 Nambanaka, Naniwa-ku, Osaka', notes: 'Flat walk west on Nansan-dori; opens 7:00 AM.' },
       { day: 'day4', dayLabel: 'Wed, Dec 16', mode: 'transit', time: '15m', title: 'Nippombashi Exit 5 → Kids Plaza (Ogimachi Exit 2)', origin: 'Nippombashi Station, Osaka', destination: 'Kids Plaza Osaka, Ogimachi, Osaka', notes: 'Brown Sakaisuji Line 5 stops north to Ogimachi (K12) Exit 2 elevator.' },
       { day: 'day4', dayLabel: 'Wed, Dec 16', mode: 'walking', time: '1m', title: 'Kids Plaza → Tenjinbashisuji Covered Arcade', origin: 'Kids Plaza Osaka, Ogimachi, Osaka', destination: 'Tenjinbashisuji Shopping Street, Osaka', notes: 'Step immediately next door for warm lunch.' },
       { day: 'day4', dayLabel: 'Wed, Dec 16', mode: 'transit', time: '12m', title: 'Ogimachi Exit 2 → Nakanoshima Book Forest', origin: 'Ogimachi Station, Osaka', destination: 'Nakanoshima Children\'s Book Forest, Osaka', notes: 'Brown Sakaisuji Line 2 stops south to Kitahama (K14) Exit 26 or Naniwabashi Exit 2/3 elevator.' },

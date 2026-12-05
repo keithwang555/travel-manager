@@ -137,6 +137,48 @@
       <!-- TAB 1: PLAN (CLEAN DAY-BY-DAY ITINERARY)               -->
       <!-- ====================================================== -->
       <section id="tab-plan" class="space-y-4">
+        <!-- PRE-TRIP ACTION CHECKLIST CARD -->
+        <div class="bg-white dark:bg-slate-900 rounded-3xl p-5 shadow-editorial dark:border dark:border-slate-800/80 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold uppercase tracking-wider text-rose-600 dark:text-rose-400 flex items-center gap-1.5">
+              <i data-lucide="check-square" class="w-4 h-4"></i> Pre-Trip Action Checklist
+            </span>
+            <span class="text-[11px] font-mono text-slate-400">In Priority Order</span>
+          </div>
+
+          <div class="space-y-2">
+            <div class="p-3 rounded-2xl bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200/70 dark:border-amber-900/40 space-y-1">
+              <div class="flex items-center justify-between text-xs font-bold text-amber-900 dark:text-amber-300">
+                <span>1. Nakanoshima Book Forest Reservation</span>
+                <span class="font-mono text-[11px] text-amber-700 dark:text-amber-400">Wed, Dec 2 @ 9:00 AM SGT</span>
+              </div>
+              <p class="text-[12px] text-slate-600 dark:text-slate-300 leading-snug">
+                Set calendar alert for Wed, Dec 2 at 9:00 AM SGT (10:00 AM JST) to book free Wed, Dec 16 Session C (13:30–15:00) at <a href="https://kodomohonnomori-osaka.resv.jp" target="_blank" rel="noopener noreferrer" class="text-rose-600 underline">kodomohonnomori-osaka.resv.jp</a>.
+              </p>
+            </div>
+
+            <div class="p-3 rounded-2xl bg-stone-50 dark:bg-slate-800/60 border border-stone-200/60 dark:border-slate-800 space-y-1">
+              <div class="flex items-center justify-between text-xs font-bold text-slate-900 dark:text-white">
+                <span>2. LEGOLAND Discovery Center Osaka</span>
+                <span class="font-mono text-[11px] text-slate-500">1–2 Weeks Prior</span>
+              </div>
+              <p class="text-[12px] text-slate-600 dark:text-slate-300 leading-snug">
+                Reserve timed entry online for Mon, Dec 14 at 1:30 PM or 2:00 PM (entries after 2:00 PM qualify for ~20% weekday afternoon discount).
+              </p>
+            </div>
+
+            <div class="p-3 rounded-2xl bg-stone-50 dark:bg-slate-800/60 border border-stone-200/60 dark:border-slate-800 space-y-1">
+              <div class="flex items-center justify-between text-xs font-bold text-slate-900 dark:text-white">
+                <span>3. Kids Plaza Osaka Online Tickets</span>
+                <span class="font-mono text-[11px] text-slate-500">Advance Purchase</span>
+              </div>
+              <p class="text-[12px] text-slate-600 dark:text-slate-300 leading-snug">
+                Buy 1 Adult + 1 Child mobile voucher via Klook/KKday before Wed, Dec 16 to skip the 1F ticket counter line on arrival.
+              </p>
+            </div>
+          </div>
+        </div>
+
         <div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-0.5" id="day-pills-container"></div>
         <div id="plan-day-container" class="space-y-4"></div>
       </section>
@@ -190,7 +232,8 @@
             <button type="button" onclick="setJpyAmount(500)" class="px-2.5 py-1 rounded-full bg-stone-100 dark:bg-slate-800 hover:bg-rose-50 dark:hover:bg-slate-700 font-mono text-xs font-semibold text-slate-700 dark:text-slate-300 shrink-0">¥500</button>
             <button type="button" onclick="setJpyAmount(1000)" class="px-2.5 py-1 rounded-full bg-stone-100 dark:bg-slate-800 hover:bg-rose-50 dark:hover:bg-slate-700 font-mono text-xs font-semibold text-slate-700 dark:text-slate-300 shrink-0">¥1,000</button>
             <button type="button" onclick="setJpyAmount(5500)" class="px-2.5 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/40 hover:bg-emerald-100 font-mono text-xs font-semibold text-emerald-700 dark:text-emerald-300 shrink-0">¥5,500 Tax-Free</button>
-            <button type="button" onclick="setJpyAmount(10000)" class="px-2.5 py-1 rounded-full bg-stone-100 dark:bg-slate-800 hover:bg-rose-50 dark:hover:bg-slate-700 font-mono text-xs font-semibold text-slate-700 dark:text-slate-300 shrink-0">¥10,000</button>
+            <button type="button" onclick="setJpyAmount(5940)" class="px-2.5 py-1 rounded-full bg-stone-100 dark:bg-slate-800 hover:bg-rose-50 dark:hover:bg-slate-700 font-mono text-xs font-semibold text-slate-700 dark:text-slate-300 shrink-0">¥5,940 OGON</button>
+            <button type="button" onclick="setJpyAmount(17050)" class="px-2.5 py-1 rounded-full bg-stone-100 dark:bg-slate-800 hover:bg-rose-50 dark:hover:bg-slate-700 font-mono text-xs font-semibold text-slate-700 dark:text-slate-300 shrink-0">¥17,050 Montbell</button>
           </div>
         </div>
 
@@ -219,7 +262,7 @@
                   <span id="badge-asset-hyatt" class="hidden px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 text-[10px] font-mono font-semibold">PDF Saved</span>
                 </div>
                 <h3 class="text-[15px] font-bold text-slate-900 dark:text-white mt-1">Caption by Hyatt Namba Osaka</h3>
-                <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Sun, Dec 13 (3:00 PM) – Thu, Dec 17 (8:00 AM target)</p>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Sun, Dec 13 (3:00 PM) – Thu, Dec 17 (7:30 AM checkout)</p>
               </div>
               <button onclick="copyText('40023B32617210', 'Hyatt Confirmation')" class="px-2.5 py-1 rounded-xl bg-stone-100 dark:bg-slate-800 font-mono text-xs font-semibold text-slate-800 dark:text-slate-200 flex items-center gap-1 shrink-0 hover:text-rose-600">
                 #40023B32617210 <i data-lucide="copy" class="w-3 h-3 text-slate-400"></i>
@@ -245,10 +288,10 @@
                 <span class="toggle-chevron inline-flex transition-transform duration-200"><i data-lucide="chevron-down" class="w-4 h-4 shrink-0"></i></span>
               </button>
               <div id="wallet-hyatt-details" class="hidden pt-3 space-y-2 text-[13px] text-slate-600 dark:text-slate-300">
-                <div>• <strong>Room:</strong> 1 Queen Bed, City View (20 sqm, walk-in rain shower, table & chairs; Floor 10/11 high floor & 11:00 AM arrival logged).</div>
+                <div>• <strong>Room:</strong> 1 Queen Bed, City View (20 sqm, walk-in rain shower, table & chairs; Floor 10/11 high floor & ~12:30 PM bag drop logged).</div>
                 <div>• <strong>Guest:</strong> MR HEPING WANG (WoH <span class="font-mono">#604601623L</span>) • 1 Adult, 1 Child (under 12 free).</div>
-                <div>• <strong>Address:</strong> 2-7-5 Nippombashi, Chuo-ku, Osaka (<span class="font-mono">+81 6-6649-4321</span>).</div>
-                <div>• <strong>House Rules:</strong> 100% cashless hotel; up to ¥500/person/night local tax at check-in; no outside konbini food in 1F lounge (eat at room table); 2F coin laundry.</div>
+                <div>• <strong>Address:</strong> 2-7-5 Nippombashi, Chuo-ku, Osaka (<span class="font-mono">+81 6 6649 4321</span>).</div>
+                <div>• <strong>House Rules:</strong> 100% cashless hotel; accommodation tax at check-in; no outside konbini food in 1F lounge (eat at room table); 2F coin laundry.</div>
               </div>
             </div>
           </div>
@@ -286,9 +329,9 @@
                 <span class="toggle-chevron inline-flex transition-transform duration-200"><i data-lucide="chevron-down" class="w-4 h-4 shrink-0"></i></span>
               </button>
               <div id="wallet-scoot-details" class="hidden pt-3 space-y-2 text-[13px] text-slate-600 dark:text-slate-300">
-                <div>• <strong>Outbound TR 880 (Sun, Dec 13):</strong> SIN T1 03:05 → KIX T1 10:15 (B787-9, 6h 10m). Seats <strong>32C</strong> (Heping) & <strong>32B</strong> (Ethan).</div>
-                <div>• <strong>Return TR 881 (Thu, Dec 17):</strong> KIX T1 11:30 → SIN T1 17:30 (B787-8, 7h 00m). Seats <strong>11D</strong> (Heping) & <strong>11E</strong> (Ethan). Strict 10:30 AM bag-drop cutoff.</div>
-                <div>• <strong>Ticket #:</strong> <span class="font-mono">8823131497</span> • Flex included • Onboard F&B accepts Visa/Mastercard only.</div>
+                <div>• <strong>Outbound TR 880 (Sun, Dec 13):</strong> SIN T1 03:05 → KIX T1 10:15 (B787-9, 6h 10m). Seats <strong>32B</strong> (Ethan) & <strong>32C</strong> (Heping).</div>
+                <div>• <strong>Return TR 881 (Thu, Dec 17):</strong> KIX T1 11:30 → SIN T1 17:30 (B787-8, 7h 00m). Seats <strong>11D</strong> (Heping) & <strong>11E</strong> (Ethan). Strict 10:30 AM (60 min before) bag-drop cutoff.</div>
+                <div>• <strong>Ticket #:</strong> <span class="font-mono">8823131497</span> • 2x 20 kg checked bags.</div>
               </div>
             </div>
           </div>
@@ -326,8 +369,8 @@
               </button>
               <div id="wallet-usj-details" class="hidden pt-3 space-y-2 text-[13px] text-slate-600 dark:text-slate-300">
                 <div>• <strong>1-Day Studio Passes:</strong> Adult <span class="font-mono">USJ-P1X000000JNPMM</span> (¥9,400) & Child <span class="font-mono">USJ-P1X000000JNPMN</span> (¥5,800).</div>
-                <div>• <strong>2x Express Pass 5 (Race & Minion Special):</strong> <span class="font-mono">USJ-P1X000000102MV</span> & <span class="font-mono">USJ-P1X000000102MW</span>.</div>
-                <div>• <strong>Timed Windows:</strong> 11:20–12:20 Super Nintendo World™; 11:20–11:50 Mario Kart; 15:00–15:30 Villain-Con Minion Blast + untimed Minion Mayhem & JAWS™.</div>
+                <div>• <strong>2x Express Pass 5 (Race & Minion Special):</strong> Inquiry Nos. <span class="font-mono">USJ-P1X000000102MV</span> (Serial P:1302.0.261026.47726) & <span class="font-mono">USJ-P1X000000102MW</span> (Serial P:1302.0.261026.47734).</div>
+                <div>• <strong>Timed Windows:</strong> 11:20–12:20 Super Nintendo World™; 11:20–11:50 Mario Kart: Koopa's Challenge™; 15:00–15:30 Illumination's Villain-Con Minion Blast + untimed Minion Mayhem & Choice A (JAWS™).</div>
                 <div class="pt-1 flex items-center gap-2">
                   <label class="flex-1 py-2 px-3 rounded-xl bg-stone-100 dark:bg-slate-800 text-xs font-semibold text-center cursor-pointer">
                     Attach Studio PDF
@@ -352,7 +395,7 @@
                   <span id="badge-asset-kids_plaza" class="hidden px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 text-[10px] font-mono font-semibold">PDF Saved</span>
                 </div>
                 <h3 class="text-[15px] font-bold text-slate-900 dark:text-white mt-1">Kids Plaza Osaka</h3>
-                <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Wed, Dec 16 (9:30 AM – 5:00 PM) • 1 Adult + 1 Child</p>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Wed, Dec 16 (9:50 AM – 12:15 PM) • 1 Adult + 1 Child</p>
               </div>
               <button onclick="openQrFullscreen('qr-kids-plaza')" class="px-2.5 py-1 rounded-xl bg-stone-100 dark:bg-slate-800 font-mono text-xs font-semibold text-slate-800 dark:text-slate-200 flex items-center gap-1 shrink-0 hover:text-rose-600">
                 QR Pass <i data-lucide="qr-code" class="w-3 h-3 text-rose-600"></i>
@@ -378,26 +421,33 @@
                 <span class="toggle-chevron inline-flex transition-transform duration-200"><i data-lucide="chevron-down" class="w-4 h-4 shrink-0"></i></span>
               </button>
               <div id="wallet-kids-plaza-details" class="hidden pt-3 space-y-2 text-[13px] text-slate-600 dark:text-slate-300">
-                <div>• <strong>Voucher Entry:</strong> Present mobile QR/PDF voucher to skip the 1F ticket counter line (last entry 4:15 PM; same-day re-entry allowed with stub).</div>
+                <div>• <strong>Voucher Entry:</strong> Present pre-booked mobile voucher (Klook/KKday) to skip the 1F ticket counter line (last entry 4:15 PM; same-day re-entry allowed with stub).</div>
                 <div>• <strong>Subway Exit:</strong> Brown Sakaisuji Line to <strong>Ogimachi Station (K12) — Exit 2 (elevator)</strong> opens directly outside Kids Plaza Osaka.</div>
-                <div>• <strong>Highlights:</strong> Hundertwasser Kids Town (4F), pretend supermarket & post office (4F), Kantele TV Studio (3F), giant soap bubbles & water physics (5F).</div>
+                <div>• <strong>Highlights:</strong> Hundertwasser Kids Town (4F), pretend supermarket & post office (4F), Kantele TV Studio (3F), soap bubbles & water physics (5F).</div>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- 4. ON-GROUND BUDGET & PAYMENT SPLIT -->
+        <!-- 4. S$1,000 (~¥123,500) ON-GROUND BUDGET & PAYMENT SPLIT CARD (APPENDIX D SYNCED) -->
         <div class="bg-white dark:bg-slate-900 rounded-3xl p-5 shadow-editorial dark:border dark:border-slate-800/80 space-y-4">
           <div class="flex items-center justify-between gap-2">
-            <h3 class="text-[15px] font-bold text-slate-900 dark:text-white">On-Ground Budget</h3>
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-rose-600 dark:text-rose-400">Appendix D • Budget & Split</span>
+              <h3 class="text-[15px] font-bold text-slate-900 dark:text-white mt-0.5">S$1,000 (~¥123,500) On-Ground Budget</h3>
+            </div>
             <span class="px-2.5 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 font-mono text-xs font-bold shrink-0">
               S$1,000 Cap
             </span>
           </div>
 
-          <!-- 3-Channel Payment Split -->
-          <div class="space-y-2">
-            <div class="p-3 rounded-2xl bg-stone-50 dark:bg-slate-800/60 border border-stone-200/60 dark:border-slate-800 space-y-1">
+          <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+            Calculated at 1 JPY ≈ 0.0081 SGD. Excludes pre-booked Scoot flights, Caption by Hyatt accommodation (~S$724–S$728), and Klook USJ Studio & Express passes.
+          </p>
+
+          <!-- 3-Channel Payment Split Up Front -->
+          <div class="space-y-2.5">
+            <div class="p-3.5 rounded-2xl bg-stone-50 dark:bg-slate-800/60 border border-stone-200/60 dark:border-slate-800 space-y-1">
               <div class="flex items-center justify-between text-xs">
                 <span class="font-bold text-slate-900 dark:text-white flex items-center gap-1.5">
                   <i data-lucide="credit-card" class="w-3.5 h-3.5 text-rose-600"></i> Trust Debit Card (0% FX Fee)
@@ -405,11 +455,11 @@
                 <span class="font-mono font-bold text-rose-600 dark:text-rose-400">~S$840 / ~¥103,500</span>
               </div>
               <p class="text-[12px] text-slate-600 dark:text-slate-300 leading-snug">
-                Primary Visa for 95%+ of spend (USJ dining/merch, Kaiyukan & LEGOLAND online, PARCO/Hands, Daimaru/ABC-Mart, MontBell, restaurants, 7-Eleven, ICOCA top-ups). Select JPY at terminals. Carry passport for 10% tax-free on ¥5,500+.
+                Primary tap-to-pay Visa for 95%+ of expenses (USJ dining/merch, Kaiyukan & LEGOLAND online, PARCO/Hands, Daimaru/ABC-Mart shoes, MontBell, restaurants, 7-Eleven, and ICOCA top-ups). Select JPY at terminals. Carry physical passport for 10% tax-free on ¥5,500+ single-store purchases.
               </p>
             </div>
 
-            <div class="p-3 rounded-2xl bg-stone-50 dark:bg-slate-800/60 border border-stone-200/60 dark:border-slate-800 space-y-1">
+            <div class="p-3.5 rounded-2xl bg-stone-50 dark:bg-slate-800/60 border border-stone-200/60 dark:border-slate-800 space-y-1">
               <div class="flex items-center justify-between text-xs">
                 <span class="font-bold text-slate-900 dark:text-white flex items-center gap-1.5">
                   <i data-lucide="smartphone" class="w-3.5 h-3.5 text-emerald-600"></i> Digital ICOCA (Apple/Google Wallet)
@@ -417,11 +467,11 @@
                 <span class="font-mono font-bold text-emerald-600 dark:text-emerald-400">~S$28 / ¥3,500</span>
               </div>
               <p class="text-[12px] text-slate-600 dark:text-slate-300 leading-snug">
-                Loaded via Trust card. One-handed tap for Osaka Metro subways, Hanshin/JR to USJ, and Keihan Line. (Ethan rides free under preschooler Yōji rule).
+                Loaded via Trust card. One-handed tap for Osaka Metro subways, Hanshin/JR to USJ, and Keihan Nakanoshima Line. (Ethan rides 100% free under preschooler Yōji rule).
               </p>
             </div>
 
-            <div class="p-3 rounded-2xl bg-stone-50 dark:bg-slate-800/60 border border-stone-200/60 dark:border-slate-800 space-y-1">
+            <div class="p-3.5 rounded-2xl bg-stone-50 dark:bg-slate-800/60 border border-stone-200/60 dark:border-slate-800 space-y-1">
               <div class="flex items-center justify-between text-xs">
                 <span class="font-bold text-slate-900 dark:text-white flex items-center gap-1.5">
                   <i data-lucide="banknote" class="w-3.5 h-3.5 text-amber-600"></i> Physical JPY Cash
@@ -429,30 +479,31 @@
                 <span class="font-mono font-bold text-amber-600 dark:text-amber-400">~S$132 / ¥16k–¥20k</span>
               </div>
               <p class="text-[12px] text-slate-600 dark:text-slate-300 leading-snug">
-                Single 7-Eleven ATM withdrawal on arrival using Trust card. Dedicated to Kuromon Market seafood stalls, 2F coin laundry, gachapon & cash-only eateries.
+                Single 7-Eleven ATM withdrawal upon arrival using Trust debit card. Dedicated to Kuromon Market seafood stalls, Kids Plaza Osaka 1F ticket counter, 2F coin laundry, gachapon, and small cash-only eateries.
               </p>
             </div>
           </div>
 
-          <!-- Left-Aligned Category Breakdown Toggle -->
+          <!-- Collapsible Category Breakdown -->
           <div>
             <button onclick="toggleDetails('wallet-budget-breakdown', this)" class="w-full pt-2.5 border-t border-stone-100 dark:border-slate-800 flex items-center justify-between text-left text-xs font-medium text-slate-500 hover:text-slate-900 dark:hover:text-white transition">
-              <span class="text-left">View Category Breakdown</span>
+              <span class="text-left font-semibold">View Collapsible Category Breakdown</span>
               <span class="toggle-chevron inline-flex transition-transform duration-200"><i data-lucide="chevron-down" class="w-4 h-4 shrink-0"></i></span>
             </button>
+
             <div id="wallet-budget-breakdown" class="hidden pt-3 space-y-2.5 text-[12.5px] text-slate-600 dark:text-slate-300">
               <div class="flex items-start justify-between gap-2 border-b border-stone-100 dark:border-slate-800/60 pb-2">
                 <div>
                   <div class="font-bold text-slate-900 dark:text-white">Food, Seafood & Konbini</div>
-                  <div class="text-[11.5px] text-slate-500">Day 2 Kuromon breakfast (¥8k–11k), Day 3 USJ dining (¥8.5k–11.5k), sit-down meals & Onigiri Gorichan</div>
+                  <div class="text-[11.5px] text-slate-500">Day 2 Kuromon Market seafood breakfast (¥8k–¥11k), Day 3 USJ indoor lunch & snacks (¥8.5k–¥11.5k), plus 4 days of sit-down meals, coffee & 7-Eleven runs (¥25.5k–¥31.5k).</div>
                 </div>
                 <div class="font-mono font-semibold text-right shrink-0">¥42k–54k<br><span class="text-[11px] text-slate-400">~S$340–437</span></div>
               </div>
 
               <div class="flex items-start justify-between gap-2 border-b border-stone-100 dark:border-slate-800/60 pb-2">
                 <div>
-                  <div class="font-bold text-slate-900 dark:text-white">Ethan's White PU Leather P1 Shoes</div>
-                  <div class="text-[11.5px] text-slate-500">ASICS Kids LAZERBEAM MM-MG White (1154A198-200) at ABC-Mart Grand Stage Shinsaibashi (10% tax-free at ¥5,500+)</div>
+                  <div class="font-bold text-slate-900 dark:text-white">Ethan's White PU Leather P1 School Shoes</div>
+                  <div class="text-[11.5px] text-slate-500">ASICS Kids LAZERBEAM MM-MG White (Model 1154A198-200, 19–23 cm) at ABC-Mart Grand Stage Shinsaibashi (10% tax-free at ¥5,500+ with passport).</div>
                 </div>
                 <div class="font-mono font-semibold text-right shrink-0">¥5k–6k<br><span class="text-[11px] text-slate-400">~S$41–49</span></div>
               </div>
@@ -460,7 +511,7 @@
               <div class="flex items-start justify-between gap-2 border-b border-stone-100 dark:border-slate-800/60 pb-2">
                 <div>
                   <div class="font-bold text-slate-900 dark:text-white">Automated Pop-Up Card Holder</div>
-                  <div class="text-[11.5px] text-slate-500">OGON Slider Card Case at Hands (Shinsaibashi PARCO 9F–11F; 10% tax-free eligible)</div>
+                  <div class="text-[11.5px] text-slate-500">OGON Slider Card Case at Hands (Shinsaibashi PARCO 9F–11F, ¥5,940; 10% tax-free eligible).</div>
                 </div>
                 <div class="font-mono font-semibold text-right shrink-0">¥5,940<br><span class="text-[11px] text-slate-400">~S$48</span></div>
               </div>
@@ -468,7 +519,7 @@
               <div class="flex items-start justify-between gap-2 border-b border-stone-100 dark:border-slate-800/60 pb-2">
                 <div>
                   <div class="font-bold text-slate-900 dark:text-white">Montbell U.L. Thermawrap Jacket (#1101539)</div>
-                  <div class="text-[11.5px] text-slate-500">MontBell @ Namba City South Bldg B1F (10% tax-free with physical passport)</div>
+                  <div class="text-[11.5px] text-slate-500">MontBell @ Namba City South Bldg B1F (~¥17,050; 10% tax-free with physical passport).</div>
                 </div>
                 <div class="font-mono font-semibold text-right shrink-0">¥17,050<br><span class="text-[11px] text-slate-400">~S$138</span></div>
               </div>
@@ -476,7 +527,7 @@
               <div class="flex items-start justify-between gap-2 border-b border-stone-100 dark:border-slate-800/60 pb-2">
                 <div>
                   <div class="font-bold text-slate-900 dark:text-white">Toys, USJ Gear & Hotel Extras</div>
-                  <div class="text-[11.5px] text-slate-500">USJ Power-Up Band™ (¥5,600), PARCO/Daimaru toys, hotel tax & 2F coin laundry (~¥2.2k)</div>
+                  <div class="text-[11.5px] text-slate-500">Optional USJ Power-Up Band™ (¥5,600), PARCO 6F / Daimaru 9F toys (¥4.5k–¥10k), plus accommodation tax at check-in & 2F coin laundry (~¥2.2k).</div>
                 </div>
                 <div class="font-mono font-semibold text-right shrink-0">¥12k–18k<br><span class="text-[11px] text-slate-400">~S$97–146</span></div>
               </div>
@@ -484,22 +535,22 @@
               <div class="flex items-start justify-between gap-2 border-b border-stone-100 dark:border-slate-800/60 pb-2">
                 <div>
                   <div class="font-bold text-slate-900 dark:text-white">Remaining Attractions</div>
-                  <div class="text-[11.5px] text-slate-500">Kaiyukan (¥3.5k), LEGOLAND (~¥4.6k–5.6k), Kids Plaza (Booked), Nakanoshima Art Museum (~¥1.6k–1.8k; Ethan free)</div>
+                  <div class="text-[11.5px] text-slate-500">LEGOLAND Discovery Center (~¥4.6k–¥5.6k with post-2:00 PM ~20% weekday discount), Kids Plaza Osaka (¥2k–¥2.3k), Nakanoshima Art Museum (¥2.6k–¥3k; under-18 free), Book Forest & Hikari-Renaissance (¥0).</div>
                 </div>
-                <div class="font-mono font-semibold text-right shrink-0">¥9.7k–10.9k<br><span class="text-[11px] text-slate-400">~S$84–94</span></div>
+                <div class="font-mono font-semibold text-right shrink-0">¥9k–11.5k<br><span class="text-[11px] text-slate-400">~S$73–93</span></div>
               </div>
 
               <div class="flex items-start justify-between gap-2 border-b border-stone-100 dark:border-slate-800/60 pb-2">
                 <div>
                   <div class="font-bold text-slate-900 dark:text-white">Airport & Local Transit</div>
-                  <div class="text-[11.5px] text-slate-500">Rapi:t β round-trip (¥2,980; Ethan free on lap), ICOCA load (¥3.5k), Day 4 taxi cushion (~¥1k)</div>
+                  <div class="text-[11.5px] text-slate-500">Nankai Rapi:t β round-trip (¥2,980 adult; Ethan free on lap or +¥750/way for own seat), digital ICOCA load (¥3,500; Ethan free under yōji rule), plus Day 4 short taxi cushion (~¥1,000).</div>
                 </div>
                 <div class="font-mono font-semibold text-right shrink-0">¥6.5k–8.5k<br><span class="text-[11px] text-slate-400">~S$53–69</span></div>
               </div>
 
               <div class="flex items-start justify-between gap-2 pt-1 font-semibold text-emerald-600 dark:text-emerald-400">
                 <div>Unallocated Cushion</div>
-                <div class="font-mono text-right">~S$19–S$199<br><span class="text-[11px] opacity-80">(~¥2,200–¥23,000)</span></div>
+                <div class="font-mono text-right">~S$0–S$215<br><span class="text-[11px] opacity-80">(~¥0–¥26,500)</span></div>
               </div>
             </div>
           </div>
@@ -775,7 +826,7 @@
     // ========================================================
     // AUTO-UPDATED REAL-TIME JPY → SGD FX CONVERTER
     // ========================================================
-    let jpyToSgdRate = parseFloat(localStorage.getItem('osaka_jpy_sgd_rate')) || 0.00865;
+    let jpyToSgdRate = parseFloat(localStorage.getItem('osaka_jpy_sgd_rate')) || 0.0081;
     let lastFxFetchTs = parseInt(localStorage.getItem('osaka_jpy_sgd_ts') || '0', 10);
 
     function updateFxBadge() {
@@ -857,17 +908,18 @@
         pillDate: 'Dec 13',
         pillDay: 'Sun • Arrival',
         shortDate: 'Sun, Dec 13',
-        fullTitle: 'Sun, Dec 13 — Arrival, Shinpachi Lunch, Shopping & Neon Walk',
-        area: 'Minami / Namba • Shinsaibashi',
+        fullTitle: 'Sun, Dec 13 — Arrival, Seafood & Neon Walk',
+        area: 'Minami / Namba (all on foot)',
         events: [
           {
             time: '10:15 AM – 11:35 AM',
-            title: 'KIX Terminal 1 Arrival, Bags & Buffer (80 min)',
-            summary: 'Disembark Scoot TR 880 (Seats 32B/32C), clear Visit Japan Web lanes, collect two 20 kg bags, take a bathroom/snack break & cross 2F skybridge to Nankai Station.',
+            title: 'KIX Terminal 1 Arrival, Immigration, Bags & Buffer',
+            summary: 'Disembark Scoot TR 880 (Seats 32B/32C), clear Visit Japan Web lanes, collect two 20 kg bags, take a bathroom/snack break, and cross 2F skybridge to Kansai-Airport Station (Nankai Electric Railway — orange/blue signage, not JR).',
             phraseIds: ['tr-restroom', 'tr-yoji'],
             details: [
-              'Clear immigration/customs using your Visit Japan Web QR codes and collect two 20 kg checked bags.',
-              'Take a calm bathroom/water break, then cross the 2F pedestrian skybridge to Kansai-Airport Station — Nankai Electric Railway (orange/blue signage, NOT JR).'
+              'Disembark Scoot TR 880 (Seats 32B/32C), clear Visit Japan Web lanes, collect two 20 kg bags.',
+              'Take a bathroom/snack break and cross the 2F skybridge to Kansai-Airport Station (Nankai Electric Railway — orange/blue signage, not JR).',
+              'Follow overhead signs out of Terminal 1 arrivals across the pedestrian skybridge to Kansai-Airport Station (2nd floor) and head to the Nankai Electric Railway ticket machines/counter (orange/blue signage—not JR).'
             ],
             route: {
               label: 'Walk: KIX T1 → Nankai Station',
@@ -878,13 +930,13 @@
           },
           {
             time: '11:35 AM or 12:05 PM',
-            title: 'Nankai Rapi:t Limited Express to Namba + Bag Drop',
-            summary: 'Take Sunday/Holiday 11:35 AM Rapi:t β (arrives 12:14 PM) or 12:05 PM Rapi:t α (arrives 12:45 PM), exit Nankai Namba South Exit 1F elevator onto Nansan-dori & drop bags at Caption.',
+            title: 'Nankai Rapi:t Limited Express to Namba',
+            summary: 'Board Sunday/Holiday 11:35 AM Rapi:t β (arrives Namba 12:14 PM) or 12:05 PM Rapi:t α (arrives Namba 12:45 PM) — ¥1,490 adult reserved seat. Ethan rides free on lap (or ¥750 own seat). Bag drop at Caption (~12:30–1:00 PM).',
             phraseIds: ['tr-rapit-counter', 'tr-namba-south', 'tr-hotel-checkin'],
             details: [
-              'Board Sunday/Holiday 11:35 AM Rapi:t β (arrives Namba 12:14 PM) or 12:05 PM Rapi:t α (arrives Namba 12:45 PM) — ¥1,490 adult reserved seat (backup: 12:35 PM Rapi:t β arrives 1:14 PM; Airport Express runs every ~15 min). Ethan rides free on lap (or ¥750 own seat).',
-              'At Nankai Namba Station: Take South Exit (南口 / Minami-guchi) via the 1F Street-Level Elevator onto Nansan-dori (なんさん通り).',
-              'Walk 400 m (6–8 min flat, zero stairs) straight east across Sakaisuji Ave to Caption by Hyatt Namba Osaka (2-7-5 Nippombashi) and leave luggage at the front desk (room check-in opens at 3:00 PM).'
+              'Board the Sunday/Holiday 11:35 AM Rapi:t β (arrives Namba 12:14 PM) or 12:05 PM Rapi:t α (arrives Namba 12:45 PM) — ¥1,490 adult reserved seat (backup: 12:35 PM Rapi:t β arrives 1:14 PM; Nankai Airport Express departs every ~15 min). Ethan rides free on lap (or ¥750 own seat).',
+              'Exit at Nankai Namba Station: Take Nankai Namba Station — South Exit (南口 / Minami-guchi) via the 1F Street-Level Elevator onto Nansan-dori (なんさん通り).',
+              'Walk 400 m (6–8 min flat) straight east across Sakaisuji Ave to Caption by Hyatt Namba Osaka (2-7-5 Nippombashi) and drop luggage at the desk (check-in 3:00 PM).'
             ],
             route: {
               label: 'Transit: KIX T1 → Nankai Namba',
@@ -902,11 +954,11 @@
           {
             time: '1:00 PM – 2:30 PM',
             title: 'Shinpachi Shokudō Nanba Nankaitōri (Charcoal-Grilled Fish Lunch)',
-            summary: '4–5 min flat walk west from Caption (12-32 Nanbasennichimae; open 7:00 AM – 11:00 PM) for charcoal-grilled fish teishoku sets.',
+            summary: '4–5 minutes flat walk west from Caption along Nansan-dori / Nankai-dori to 12-32 Nanbasennichimae, Chuo-ku (open 7:00 AM – 11:00 PM daily).',
             phraseIds: ['tr-dining-table', 'tr-dining-kidfriendly', 'tr-dining-pay'],
             details: [
-              'Walk 4–5 min west along Nansan-dori / Nankai-dori to Shinpachi Shokudō Nanba Nankaitōri (12-32 Nanbasennichimae, Chuo-ku; open 7:00 AM – 11:00 PM daily).',
-              'Charcoal-grilled fatty salmon belly, mackerel, steamed rice, miso soup & pickles (~¥800–¥1,200; English picture tablet ordering at every seat).'
+              'Walk: 4–5 minutes flat walk west from Caption along Nansan-dori / Nankai-dori to 12-32 Nanbasennichimae, Chuo-ku (open 7:00 AM – 11:00 PM daily).',
+              'What to expect: Bustling local Japanese canteen specializing in charcoal-grilled fish set meals (teishoku — grilled fatty salmon belly, mackerel, steamed rice, miso soup & pickles; ~¥800–¥1,200; English picture tablet ordering at every seat).'
             ],
             route: {
               label: 'Walk: Caption → Shinpachi Shokudō Nanba',
@@ -917,15 +969,15 @@
           },
           {
             time: '2:45 PM – 5:00 PM',
-            title: 'Shinsaibashi PARCO (6F & 9F–11F) & Daimaru 9F / ABC-Mart Shopping',
-            summary: '1-stop Brown Sakaisuji subway shortcut to PARCO 6F toys, PARCO 9F–11F Hands OGON card holder & Daimaru 9F / ABC-Mart ASICS P1 shoes.',
+            title: 'No-Nap Indoor Pop-Culture & Zero-Detour Shopping Run (Shinsaibashi-Suji → PARCO 6F & 9F–11F → Daimaru 9F & Kids/Shoe Floors)',
+            summary: '1-stop subway shortcut to PARCO 6F pop-culture, 9F–11F Hands automated pop-up card holder, Daimaru 9F Pokémon Center DX & ABC-Mart Grand Stage for Ethan\'s white PU leather P1 school shoes.',
             phraseIds: ['tr-nippombashi-exit5', 'tr-parco-crysta', 'tr-ogon-sample', 'tr-kids-shoes', 'tr-taxfree'],
             details: [
-              'Subway shortcut (avoids 22-min walk): Walk 5 min to Nippombashi Station — Exit 5 (elevator), ride Osaka Metro Sakaisuji Line (BROWN — K17) northbound 1 stop (2 min) to Nagahoribashi (K16), and walk 4–5 min indoors via Crysta Nagahori into Shinsaibashi PARCO.',
-              'Shinsaibashi PARCO 6F (closes 8:00 PM): LEGO® Store, SEGA STORE OSAKA, CAPCOM Store, Godzilla Store (2m statue), Donguri Republic (Ghibli) & Crayon Shin-chan Store.',
-              'Zero-Detour Stop 1 — Automated Pop-Up Card Holder (PARCO 9F–11F Hands): OGON Slider Card Case (Hands Net Japan, ¥5,940: https://hands.net/goods/3760127774044/ | OGON Official: https://www.ogondesign.com/en/collections/slider — 10% tax-free with passport).',
-              'Zero-Detour Stop 2 — Pokémon DX & Ethan\'s White PU Leather P1 School Shoes (Daimaru 9F & ABC-Mart Grand Stage): Cross indoor bridge to Daimaru Main Building 9F (Pokémon Center Osaka DX), then step onto covered Shinsaibashi-Suji to ABC-Mart Grand Stage for ASICS Kids LAZERBEAM MM-MG (White, Model 1154A198-200, 19–23 cm): https://www.abc-mart.net/shop/g/g6867400001082/.',
-              'Optional 3:30 PM Pit Stop: Check-in opens at 3:00 PM—swing by Caption to pick up room key, drop bags & put on heavier coats before dusk.'
+              'Getting there without a long walk: Walk 5 min to Nippombashi Station — Exit 5 (elevator), ride Osaka Metro Sakaisuji Line (BROWN — K17) northbound 1 stop (2 min) to Nagahoribashi (K16), and walk 4–5 min indoors via Crysta Nagahori into Shinsaibashi PARCO (or walk 22 min / 1.6 km). Bring physical passport for 10% tax-free on ¥5,500+.',
+              'Shinsaibashi PARCO — Floor 6 (Open 10:00 AM – 8:00 PM): Take the elevator straight up to Floor 6 for Ethan\'s indoor pop-culture hub: LEGO® Store, SEGA STORE OSAKA (opened Oct 2026), CAPCOM Store Osaka, Godzilla Store Osaka (2m statue), Donguri Republic (Ghibli photo spots) & Crayon Shin-chan Official Store.',
+              'Zero-Detour Stop 1 — Automated Pop-Up Card Holder (Shinsaibashi PARCO, Floors 9F–11F Hands): Ride the same PARCO elevator up 3 floors to Hands (formerly Tokyu Hands) to test and pick up an automated trigger/click-eject cardholder—specifically the OGON Slider Card Case (Hands Net Japan, ¥5,940: https://hands.net/goods/3760127774044/ | OGON Official: https://www.ogondesign.com/en/collections/slider — thumb-slide aluminum ejector, 10% tax-free eligible with passport).',
+              'Zero-Detour Stop 2 — Pokémon DX & Ethan\'s White PU Leather P1 School Shoes (Daimaru Shinsaibashi 9F & ABC-Mart Grand Stage): Cross the indoor connecting bridge to Daimaru Shinsaibashi Main Building — Floor 9 for Pokémon Center Osaka DX (open until 8:00 PM), then step onto covered Shinsaibashi-Suji to ABC-Mart Grand Stage for Ethan\'s white PU leather P1 school shoes: ASICS Kids LAZERBEAM MM-MG (White, Model 1154A198-200, 19–23 cm) at ABC-Mart Japan: https://www.abc-mart.net/shop/g/g6867400001082/ (durable all-white synthetic/PU leather upper with Velcro strap).',
+              'Optional 3:30 PM Quick Pit Stop: Since room check-in opens at 3:00 PM, swing back to Caption briefly to grab your room key, drop off shopping bags, and put on heavier coats/gloves before dusk—without lying down for a nap.'
             ],
             route: {
               label: 'Transit: Nippombashi → PARCO (Brown Line)',
@@ -942,14 +994,15 @@
           },
           {
             time: '5:00 PM – 7:30 PM',
-            title: 'Dotonbori Canal, Midosuji Lights, MontBell @ Namba City & Dinner',
-            summary: 'Ebisu Bridge Glico sign (5:00–5:45 PM), Midosuji lights (5:45–6:30 PM), Montbell jacket (#1101539) at Namba City B1F & early dinner.',
+            title: 'Neon City Light Walk & Go-With-the-Flow Early Dinner',
+            summary: 'Dotonbori Glico sign (5:00–5:45 PM), Midosuji illuminations (5:45–6:30 PM), MontBell @ Namba City Men\'s Thermawrap Jacket #1101539 (~¥17,050) & early dinner.',
             phraseIds: ['tr-taxfree', 'tr-dining-table', 'tr-dining-kidfriendly', 'tr-dining-pay', 'tr-taxi-hotel'],
             details: [
-              '5:00 PM – 5:45 PM: Walk to Ebisu Bridge (Dotonbori Canal) for the Glico Running Man sign and giant moving crab.',
-              '5:45 PM – 6:30 PM: Step one block west onto Midosuji Boulevard (ginkgo tree illuminations 5:00 PM – 1:00 AM).',
-              'Zero-Detour Stop 3 — MontBell @ Namba City (South Bldg B1F, Open 11:00 AM – 9:00 PM): Pick up Montbell U.L. Thermawrap Jacket Men\'s (SKU #1101539, ~¥17,050, 10% tax-free with physical passport): https://www.montbell.com/jp/en/products/detail/1101539 (try Japan Size L or XL over your Mango wool quarter-zip).',
-              '6:30 PM – 7:30 PM: Casual dinner in Dotonbori/Namba, then 7–10 min walk back to Caption.'
+              'Sunset hits around 4:50 PM, and temperatures dip to 4–5°C after dark.',
+              '5:00 PM – 5:45 PM | Dotonbori Canal: Walk to Ebisu Bridge for the glowing Glico Running Man billboard, giant moving mechanical crab, and animated 3D food signs reflecting across the water.',
+              '5:45 PM – 6:30 PM | Midosuji Boulevard Illuminations: Step one block west onto Midosuji Avenue, where 4 km of ginkgo trees glow nightly (5:00 PM – 1:00 AM) with five decade-themed light zones and interactive sidewalk projections near Kita-Mido.',
+              'Zero-Detour Stop 3 — Montbell Jacket at MontBell @ Namba City (South Bldg B1F, Open 11:00 AM – 9:00 PM): At the south end of Midosuji Boulevard (connected to Nankai Namba Station, 400 m west of Caption), visit MontBell @ Namba City with your physical passport (10% tax-free) to pick up the Montbell U.L. Thermawrap Jacket Men\'s (SKU #1101539, ~¥17,050): https://www.montbell.com/jp/en/products/detail/1101539 (ultra-thin, wind-resistant STRETCH EXCELOFT® jacket with a clean, non-puffy silhouette; try Japan Size L or XL over your Mango wool quarter-zip).',
+              '6:30 PM – 7:30 PM | Early Dinner & Wind-Down: Follow your appetite in Dotonbori/Shinsaibashi (okonomiyaki, ramen, conveyor sushi, or katsu) and walk 7–10 minutes back to Caption by 7:30–8:00 PM for a full night\'s sleep.'
             ],
             route: {
               label: 'Walk: Caption → Dotonbori Glico Sign',
@@ -969,19 +1022,19 @@
       {
         id: 'day2',
         pillDate: 'Dec 14',
-        pillDay: 'Mon • Aquarium & LEGO',
+        pillDay: 'Mon • Waterfront LEGO',
         shortDate: 'Mon, Dec 14',
         fullTitle: 'Mon, Dec 14 — Kuromon Seafood Breakfast, Kaiyukan Aquarium & LEGOLAND',
-        area: 'Osaka Bay (Brown Sakaisuji → Green Chuo Line)',
+        area: 'Osaka Bay (Sakaisuji → Chuo Line to Osakako)',
         events: [
           {
             time: '9:00 AM – 10:15 AM',
             title: 'Lighter Seafood Breakfast at Kuromon Market',
-            summary: '2-minute (190 m) flat walk straight across Sakaisuji Avenue from Caption (stalls open from 9:00 AM) — lighter seafood grazing before Kaiyukan.',
+            summary: '190 meters (2 minutes) straight across Sakaisuji Avenue from Caption into the covered arcade (stalls open from 9:00 AM).',
             phraseIds: ['tr-dining-table', 'tr-dining-kidfriendly', 'tr-dining-pay'],
             details: [
-              'Walk 2 min (190 m) straight across Sakaisuji Avenue from Caption into the covered arcade (stalls open from 9:00 AM).',
-              'Lighter seafood grazing (otoro/salmon sashimi, butter-grilled scallops, takoyaki, tamagoyaki, and strawberries) so you have an appetite for lunch after Kaiyukan.'
+              'Walk: 190 meters (2 minutes) straight across Sakaisuji Avenue from Caption into the covered arcade (stalls open from 9:00 AM).',
+              'What to expect: Lighter seafood grazing (otoro/salmon sashimi, butter-grilled scallops, takoyaki, tamagoyaki, and strawberries) so you have an appetite for lunch after Kaiyukan.'
             ],
             route: {
               label: 'Walk: Caption → Kuromon Market (190m)',
@@ -993,13 +1046,12 @@
           {
             time: '10:15 AM – 11:00 AM',
             title: 'Subway to Osaka Bay (45 min buffer)',
-            summary: 'Nippombashi Exit 5 → Brown Sakaisuji Line (1 stop) → Green Chuo Line (7 stops) → Osakako Exit 1 elevator.',
+            summary: 'Nippombashi Exit 5 → Brown Sakaisuji Line (1 stop) → Green Chuo Line (7 stops) to Osakako Exit 1 elevator → 5–8 min walk north.',
             phraseIds: ['tr-nippombashi-exit5', 'tr-chuo-transfer', 'tr-osakako-exit1', 'tr-yoji'],
             details: [
-              'Walk 5 min to Nippombashi Station — Exit 5 (or Higashi / East Gate elevator).',
-              'Board Osaka Metro Sakaisuji Line (BROWN — K17) northbound (toward Tenjimbashisuji 6-chome / Kita-Senri) 1 stop (2 min) to Sakaisuji-Hommachi (K15).',
-              'Follow GREEN signs inside the station to Osaka Metro Chuo Line (GREEN — C17) westbound (toward Cosmosquare / Yumeshima) 7 stops (~14 min) to Osakako (C11).',
-              'Take Exit 1 (elevator) and walk 5–8 min north to Osaka Aquarium Kaiyukan / Tempozan Harbor Village.'
+              'Walk 5 min to Nippombashi Station — Exit 5 (or Higashi / East Gate elevator) → Osaka Metro Sakaisuji Line (BROWN — K17) northbound (toward Tenjimbashisuji 6-chome / Kita-Senri) 1 stop (2 min) to Sakaisuji-Hommachi (K15).',
+              'Follow GREEN signs to Osaka Metro Chuo Line (GREEN — C17) westbound (toward Cosmosquare / Yumeshima) 7 stops (~14 min) to Osakako (C11).',
+              'Exit 1 (elevator) → 5–8 min walk north to Osaka Aquarium Kaiyukan / Tempozan Harbor Village.'
             ],
             route: {
               label: 'Transit: Nippombashi → Osakako Station',
@@ -1017,10 +1069,10 @@
           {
             time: '11:00 AM – 1:15 PM',
             title: 'Osaka Aquarium Kaiyukan',
-            summary: 'Open 10:00 AM – 8:00 PM (11:00 AM timed e-ticket via kaiyukan.com; ¥2,800 adult + ¥700 child ages 3–6 = ¥3,500; no re-entry).',
+            summary: 'Open 10:00 AM – 8:00 PM on Mon, Dec 14 (11:00 AM timed entry e-ticket pre-booked at kaiyukan.com; ¥2,800 adult + ¥700 child = ¥3,500).',
             phraseIds: ['tr-qr-voucher', 'tr-restroom'],
             details: [
-              'Hours & Entry: Open 10:00 AM – 8:00 PM on Mon, Dec 14 (last entry 7:00 PM; no same-day re-entry once you exit). Pre-book a dated online e-ticket (11:00 AM timed entry window) at https://www.kaiyukan.com to skip the ticket counter queue (¥2,800 adult + ¥700 child ages 3–6 = ¥3,500).',
+              'Hours & Entry: Open 10:00 AM – 8:00 PM on Mon, Dec 14 (last entry 7:00 PM; no same-day re-entry once you exit). Pre-book a dated online e-ticket (11:00 AM timed entry window) at kaiyukan.com to skip the ticket counter queue (¥2,800 adult + ¥700 child ages 3–6 = ¥3,500).',
               'Highlights for Ethan (~1.15 m): Spiral ramp around the massive central Pacific Ocean tank featuring whale sharks, manta rays, sea otters, King and Adelie penguins, seals, jellyfish, and the interactive ray/shark touch zone—walking off breakfast for ~2 hours before lunch.'
             ],
             route: {
@@ -1032,8 +1084,8 @@
           },
           {
             time: '1:15 PM – 2:15 PM',
-            title: 'Waterfront Lunch Inside Tempozan Marketplace (2F)',
-            summary: 'Step right next door from Kaiyukan into Tempozan Marketplace 2F bay-view food court or Naniwa Kuishinbo Yokocho food alley.',
+            title: 'Waterfront Lunch at Tempozan Marketplace (2F)',
+            summary: 'Step right next door from Kaiyukan into Tempozan Marketplace 2F food court or retro 1960s Naniwa Kuishinbo Yokocho food alley.',
             phraseIds: ['tr-dining-table', 'tr-dining-kidfriendly', 'tr-restroom'],
             details: [
               'Step right next door from Kaiyukan into Tempozan Marketplace (2F food court overlooking Osaka Bay or the retro 1960s Naniwa Kuishinbo Yokocho food alley) before heading up to the 3rd floor.'
@@ -1041,12 +1093,12 @@
           },
           {
             time: '2:15 PM – 4:45 PM',
-            title: 'LEGOLAND Discovery Center Osaka (Tempozan 3F)',
-            summary: 'Post-2:00 PM weekday discount slot (open 10:00 AM – 6:00 PM; last entry 4:00 PM; socks mandatory for LEGO City Play Zone).',
+            title: 'LEGOLAND Discovery Center Osaka (Tempozan Marketplace 3F)',
+            summary: 'Open 10:00 AM – 6:00 PM (last admission 4:00 PM; timed tickets allow up to 3-hour stay). Weekday entries after 2:00 PM qualify for ~20% afternoon discount. Mandatory socks for Ethan.',
             phraseIds: ['tr-qr-voucher', 'tr-restroom'],
             details: [
-              'Open 10:00 AM – 6:00 PM on Mondays (last admission 4:00 PM; timed tickets allow up to a 3-hour stay). Pre-book your online timed slot (weekday entries after 2:00 PM qualify for the ~20% afternoon discount online / Klook Off-Peak Admission).',
-              'Rides & Zones for Ethan (~1.15 m): Kingdom Quest, Merlin\'s Apprentice, 4D LEGO Cinema, Miniland Osaka, and LEGO City Play Zone (bring socks!).'
+              'Hours & Entry: Open 10:00 AM – 6:00 PM on Mondays (last admission 4:00 PM; timed tickets allow up to a 3-hour stay). Pre-book your online timed slot (weekday entries after 2:00 PM qualify for the ~20% afternoon discount online / Klook Off-Peak Admission). Remember socks for Ethan for the LEGO City Play Zone.',
+              'Everything Ethan (~1.15 m) Can Do: Kingdom Quest interactive laser-zap dark ride & Merlin\'s Apprentice pedal-powered flying ride, 4D LEGO Cinema (wind, rain, snow), LEGO City Play Zone (multi-story soft-play climbing structure—bring socks!), Miniland Osaka (illuminated LEGO replica of Dotonbori, Tsutenkaku, and landmarks), and LEGO racer build-and-test ramps.'
             ],
             route: {
               label: 'Walk: Kaiyukan → LEGOLAND Osaka (Tempozan 3F)',
@@ -1056,15 +1108,15 @@
             }
           },
           {
-            time: '4:45 PM – 7:30 PM',
-            title: 'Return to Namba (Green Chuo → Brown Sakaisuji) & Dinner',
-            summary: 'Osakako Exit 1 elevator → Green Chuo Line eastbound (7 stops) → Brown Sakaisuji Line southbound (1 stop) → Nippombashi Exit 5.',
+            time: '4:45 PM – 5:30 PM',
+            title: 'Return to Namba (Line Colors & Exits) + Easy Dinner',
+            summary: 'Osakako Exit 1 elevator → Green Chuo Line eastbound (7 stops) → Sakaisuji-Hommachi → Brown Sakaisuji Line southbound (1 stop) → Nippombashi Exit 5.',
             phraseIds: ['tr-sakaisuji-return', 'tr-dining-table', 'tr-dining-pay'],
             details: [
               'Walk 5–8 min south back to Osakako Station — Enter via Exit 1 (elevator) following GREEN Osaka Metro signs.',
-              'Board Osaka Metro Chuo Line (GREEN — C11) eastbound (toward Nagata / Ikoma / Gakken Nara-Tomigaoka) 7 stops (~14 min) to Sakaisuji-Hommachi (C17).',
-              'Follow BROWN transfer signs inside the station to Osaka Metro Sakaisuji Line (BROWN — K15) southbound (toward Tengachaya) 1 stop (2 min) to Nippombashi (K17).',
-              'Take Exit 5 (or Higashi / East Gate elevator) and walk 5 min south to Caption by Hyatt; grab an easy dinner nearby.'
+              'Osaka Metro Chuo Line (GREEN — C11) eastbound (toward Nagata / Ikoma / Gakken Nara-Tomigaoka) 7 stops (~14 min) to Sakaisuji-Hommachi (C17).',
+              'Follow BROWN transfer signs to Osaka Metro Sakaisuji Line (BROWN — K15) southbound (toward Tengachaya) 1 stop (2 min) to Nippombashi (K17).',
+              'Exit 5 (or Higashi / East Gate elevator) → 5 min walk south to Caption by Hyatt; enjoy an easy dinner.'
             ],
             route: {
               label: 'Transit: Osakako → Nippombashi Exit 5',
@@ -1078,21 +1130,21 @@
       {
         id: 'day3',
         pillDate: 'Dec 15',
-        pillDay: 'Tue • USJ Day',
+        pillDay: 'Tue • USJ Full Day',
         shortDate: 'Tue, Dec 15',
-        fullTitle: 'Tue, Dec 15 — Komeda\'s Coffee Breakfast & USJ Express Pass 5',
-        area: 'Sakurajima / Bay (Hanshin Blue → JR Navy Blue)',
+        fullTitle: 'Tue, Dec 15 — USJ Full Day (Komeda\'s Coffee & Express Pass 5)',
+        area: 'Sakurajima / Bay (Hanshin Namba → JR Yumesaki Line)',
         isUsjDay: true,
         events: [
           {
             time: '8:15 AM – 9:15 AM',
             title: 'Relaxed Breakfast at Komeda\'s Coffee Namba CITY',
-            summary: 'Namba CITY Main Bldg 1F (~5–6 min flat walk west on Nansan-dori; opens 7:00 AM) — complimentary buttered toast & egg/ogura set with any drink.',
+            summary: 'Namba CITY Main Building 1F (~5–6 min flat walk west from Caption along Nansan-dori; open 7:00 AM – 10:00 PM daily).',
             phraseIds: ['tr-dining-table', 'tr-dining-kidfriendly', 'tr-dining-pay'],
             details: [
               'Location: Namba CITY Main Building 1F, 5-1-60 Namba, Chuo-ku (~5–6 min flat walk west from Caption along Nansan-dori; open 7:00 AM – 10:00 PM daily).',
               'Morning Service (before 11:00 AM): Order any drink (coffee, hot milk, or juice) to receive complimentary thick-cut buttered toast paired with boiled egg, egg salad, or ogura red bean paste, plus kid-friendly egg/ham sandwiches (~¥500–¥900; English menu, plush booth seating).',
-              'Transit shortcut to USJ: From Namba CITY, walk 1–2 min straight into Osaka-Namba Station (Hanshin Namba Line — BLUE "HS") or Kintetsu-Nippombashi Station for your 9:30 AM train to Nishikujo.'
+              'Transit shortcut to USJ: From Namba CITY, walk 1–2 min to Osaka-Namba Station (Hanshin Namba Line — BLUE \'HS\') or Kintetsu-Nippombashi Station for your 9:30 AM train to Nishikujo.'
             ],
             route: {
               label: 'Walk: Caption → Komeda\'s Coffee Namba CITY',
@@ -1104,14 +1156,14 @@
           {
             time: '9:30 AM – 10:15 AM',
             title: 'Step-by-Step Train to Universal City (45 min buffer)',
-            summary: 'Osaka-Namba / Kintetsu-Nippombashi → Hanshin Blue Line to Nishikujo → Tap out/in JR Platform 3 Navy Blue Line (2 stops to Universal City).',
+            summary: 'Kintetsu-Nippombashi / Osaka-Namba → Hanshin Line to Nishikujo → Transfer to JR Yumesaki Line Platform 3 to Universal City.',
             phraseIds: ['tr-nippombashi-exit5', 'tr-usj-nishikujo-check', 'tr-nishikujo-jr3', 'tr-yoji'],
             details: [
-              'Shortcut from Namba CITY: Walk 1–2 min into Osaka-Namba Station (Hanshin Namba Line — BLUE "HS", 4 stops / ~10 min to Nishikujo) OR walk 5 min from hotel to Kintetsu-Nippombashi Station (5 stops / ~13 min).',
-              'Board a westbound train bound for Amagasaki (尼崎) or Kobe-Sannomiya (神戸三宮) — skip trains ending at Osaka-Namba. Ride to Nishikujo (HS 45).',
-              'Tap out of Hanshin gates at Nishikujo, follow "JR Lines / JR線のりば" signs (1–2 min walk), and tap in at JR Nishikujo.',
-              'Go to Platform 3 for JR Yumesaki Line / Sakurajima Line (NAVY BLUE "P") bound for Sakurajima (桜島) / Universal City — ride 2 stops (5 min) to Universal City.',
-              'Exit Universal City main gate, turn left, and walk 5–10 min along Universal CityWalk to USJ security.'
+              'Walk 5 min to Nippombashi Station — Exit 5 (elevator) and follow underground signs to Kintetsu-Nippombashi Station (RED "A" / through-service onto Hanshin Namba Line — BLUE "HS").',
+              'Board a westbound train bound for Amagasaki (尼崎) or Kobe-Sannomiya (神戸三宮) (skip trains ending at Osaka-Namba) for 5 stops (~13 min) to Nishikujo (HS 45).',
+              'Tap out of Hanshin gates, follow "JR Lines / JR線のりば" signs (1–2 min walk), and tap in at JR Nishikujo.',
+              'Go to Platform 3 for JR Yumesaki Line / Sakurajima Line (NAVY BLUE "P") bound for Sakurajima (桜島) / Universal City for 2 stops (5 min) to Universal City.',
+              'Exit main gate, turn left, and walk 5–10 min through CityWalk to USJ gates.'
             ],
             route: {
               label: 'Transit: Osaka-Namba → Universal City',
@@ -1128,48 +1180,48 @@
           },
           {
             time: '10:15 AM – 11:10 AM',
-            title: 'Calm Security Entry & Super Nintendo World™ Buffer',
-            summary: 'Clear X-ray security after the morning rush, get Ethan\'s 107 cm+ height wristband & stroll to Nintendo World.',
+            title: 'Calm Entry & Nintendo Buffer',
+            summary: 'Clear X-ray security after the morning rush, get Ethan\'s 107 cm+ height wristband from a crew member, and stroll slowly to Super Nintendo World™ ahead of 11:20 AM.',
             phraseIds: ['tr-qr-voucher', 'tr-usj-wristband', 'tr-restroom'],
             details: [
-              'Keep physical passports and uncropped Klook QR codes ready at the gate (NO outside food/drinks past security; NO park re-entry).',
-              'Ask any crew member for Ethan\'s 107 cm+ height-confirmation wristband before heading to Super Nintendo World™.'
+              'Clear X-ray security after the morning rush, get Ethan\'s 107 cm+ height wristband from a crew member, and stroll slowly to Super Nintendo World™ ahead of 11:20 AM.'
             ]
           },
           {
-            time: '11:20 AM – 12:30 PM',
-            title: 'Super Nintendo World™ (11:20–12:20) & Mario Kart (11:20–11:50)',
-            summary: 'Guaranteed land entry (11:20–12:20) & strict 30-min Express slot for Mario Kart: Koopa\'s Challenge™ (11:20–11:50).',
+            time: '11:20 AM – 12:20 PM',
+            title: 'Super Nintendo World™ Timed Entry & Mario Kart Express Slot',
+            summary: 'Guaranteed land entry (11:20 AM–12:20 PM) & Mario Kart: Koopa\'s Challenge™ strict 30-min Express window (11:20 AM–11:50 AM).',
             phraseIds: ['tr-usj-wristband', 'tr-taxfree'],
             details: [
-              '11:20 AM – 12:20 PM: Enter Super Nintendo World™ during your Express Pass timed-entry window.',
-              '11:20 AM – 11:50 AM (Strict 30-Min Express Window): Mario Kart: Koopa\'s Challenge™ (107 cm+ with companion; non-coaster AR dark ride).',
-              'Optional: Power-Up Band™ (¥5,600) inside the land + Yoshi\'s Adventure™ standby (92 cm+). Skip Mine-Cart Madness™ (coaster).'
+              '11:20 AM – 12:20 PM: Enter Super Nintendo World™ during your guaranteed Express Pass timed-entry window.',
+              '11:20 AM – 11:50 AM (Strict 30-Min Express Window): Head straight to Mario Kart: Koopa\'s Challenge™ (107 cm+ with companion; non-coaster AR dark ride). Ask a crew member at the entrance for Ethan\'s 107 cm+ height-confirmation wristband.',
+              'Optional Nintendo Extras: Pick up a Power-Up Band™ (¥5,600) at kiosks inside the land to punch ? blocks and collect digital coins/keys, or join standby for Yoshi\'s Adventure™ (92 cm+ gentle track ride). Skip Mine-Cart Madness™ (rollercoaster).'
             ]
           },
           {
             time: '12:30 PM – 5:30 PM',
-            title: 'Warm Indoor Lunch + Afternoon Non-Coaster Express Slots',
-            summary: 'Indoor lunch (12:30–2:00 PM), Minion Mayhem (untimed), Villain-Con Minion Blast (3:00–3:30 PM slot) & JAWS™.',
+            title: 'Warm Indoor Lunch + Afternoon Non-Coaster Express Slots & Park Exploring',
+            summary: 'Indoor lunch (12:30–2:00 PM), Minion Mayhem (untimed), Villain-Con Minion Blast (3:00–3:30 PM strict slot), and JAWS™ (Choice A).',
             phraseIds: ['tr-dining-table', 'tr-dining-kidfriendly', 'tr-dining-pay', 'tr-restroom'],
             details: [
-              '12:30 PM – 2:00 PM: Warm indoor lunch (Kinopio\'s Cafe, Three Broomsticks™, or Discovery Restaurant).',
-              'Despicable Me: Minion Mayhem (Untimed Express slot; 102 cm+ with companion).',
-              '3:00 PM – 3:30 PM / 15:00–15:30 (Strict 30-Min Express Window): Illumination\'s Villain-Con Minion Blast (no height limit).',
-              'JAWS™ (Untimed Choice A Express slot — choose JAWS™ over Jurassic Park to stay dry; no height limit). Skip Forbidden Journey (122 cm min).'
+              '12:30 PM – 2:00 PM: Warm Indoor Lunch.',
+              '2:00 PM – 5:30 PM | Afternoon Non-Coaster Express Slots & Park Exploring:',
+              'Despicable Me: Minion Mayhem (Untimed Express Slot): Indoor motion simulator (102 cm+ with companion).',
+              '3:00 PM – 3:30 PM / 15:00–15:30 (Strict 30-Min Express Window): Illumination\'s Villain-Con Minion Blast (no height limit; stand-up interactive blaster).',
+              'JAWS™ (Untimed Choice A Express Slot): Choose JAWS™ over Jurassic Park - The Ride so you stay completely dry in December (no height minimum).',
+              'Note: Skip Harry Potter and the Forbidden Journey™ on the Express Pass (strict 122 cm minimum; Ethan is ~1.15 m) and skip Flight of the Hippogriff™ (rollercoaster).'
             ]
           },
           {
             time: '5:30 PM – 7:00 PM',
-            title: 'Optional Christmas Shows & Step-by-Step Return to Caption',
-            summary: 'Universal City JR Navy Blue Line (2 stops to Nishikujo) → Tap out/in Hanshin Blue/Red Line (5 stops to Kintetsu-Nippombashi Exit 5).',
+            title: 'Optional Christmas Shows & Step-by-Step Return',
+            summary: 'Universal City → JR Yumesaki Line to Nishikujo → Hanshin Namba Line to Kintetsu-Nippombashi → Exit 5.',
             phraseIds: ['tr-nishikujo-hanshin-back', 'tr-taxi-hotel'],
             details: [
-              'Optional: Gramercy Park Light Up the Night (~5:30 PM) / Joy of Lights (~6:00 PM).',
-              'Walk 5–10 min through CityWalk to Universal City Station (JR — NAVY BLUE "P") and ride JR Yumesaki Line bound for Nishikujo / Osaka (西九条・大阪) 2 stops (5 min) to Nishikujo.',
+              'Walk 5–10 min back through CityWalk to Universal City Station (JR — NAVY BLUE "P") → board JR Yumesaki Line (NAVY BLUE "P") bound for Nishikujo / Osaka (西九条・大阪) 2 stops (5 min) to Nishikujo.',
               'Tap out of JR gates, follow orange/blue "Hanshin Line / 阪神線" signs (1–2 min walk), and tap in at Hanshin Nishikujo.',
-              'Board Hanshin Namba Line (BLUE "HS" → Kintetsu Nara Line RED "A") bound for Kintetsu-Nara (近鉄奈良), Higashi-Hanazono (東花園), or Yamato-Saidaiji (大和西大寺) 5 stops (~13 min) straight to Kintetsu-Nippombashi (if train ends at Osaka-Namba, catch next eastbound train 1 stop).',
-              'Take Exit 5 (or Higashi / East Gate elevator) and walk 5 min south to Caption.'
+              'Board Hanshin Namba Line (BLUE "HS" → Kintetsu Nara Line RED "A") bound for Kintetsu-Nara (近鉄奈良), Higashi-Hanazono (東花園), or Yamato-Saidaiji (大和西大寺) 5 stops (~13 min) straight to Kintetsu-Nippombashi (if your train ends at Osaka-Namba, catch the next eastbound train 1 stop to Kintetsu-Nippombashi).',
+              'Exit 5 (or Higashi / East Gate elevator) → 5 min walk south to Caption.'
             ],
             route: {
               label: 'Transit: Universal City → Kintetsu-Nippombashi',
@@ -1183,19 +1235,18 @@
       {
         id: 'day4',
         pillDate: 'Dec 16',
-        pillDay: 'Wed • Play & Art',
+        pillDay: 'Wed • Play, Book & Art',
         shortDate: 'Wed, Dec 16',
-        fullTitle: 'Wed, Dec 16 — Yayoiken Breakfast, Kids Plaza, Book Forest & Art',
-        area: 'Kita / Nakanoshima (Brown Sakaisuji & Teal Keihan)',
+        fullTitle: 'Wed, Dec 16 — Play, Book Forest & Art',
+        area: 'Kita / Nakanoshima (Sakaisuji Line: Ogimachi → Kitahama)',
         events: [
           {
             time: '8:15 AM – 9:15 AM',
             title: 'Relaxed Breakfast at Yayoiken Nipponbashi',
-            summary: '~3–4 min flat walk north from Caption (1-5-13 Nipponbashi, right beside Nippombashi Station Exit 5; open 24h) — warm Japanese teishoku breakfast sets.',
+            summary: '1-5-13 Nipponbashi, Chuo-ku (~3–4 min flat walk north from Caption, right beside Nippombashi Station Exit 5; open 24 hours).',
             phraseIds: ['tr-dining-table', 'tr-dining-kidfriendly', 'tr-dining-pay'],
             details: [
-              'Address: 1-5-13 Nipponbashi, Chuo-ku (~3–4 min flat walk north from Caption, right beside Nippombashi Station Exit 5; open 24 hours).',
-              'Warm Japanese teishoku breakfast sets with grilled salted salmon, tamagoyaki, miso soup & unlimited rice refills (~¥500–¥800; English touchscreen ticket machine & table seating).'
+              '1-5-13 Nipponbashi, Chuo-ku (~3–4 min flat walk north from Caption, right beside Nippombashi Station Exit 5; open 24 hours; warm Japanese teishoku breakfast sets with grilled salted salmon, tamagoyaki, miso soup & unlimited rice refills; ~¥500–¥800; English touchscreen ticket machine & table seating).'
             ],
             route: {
               label: 'Walk: Caption → Yayoiken Nipponbashi',
@@ -1205,14 +1256,13 @@
             }
           },
           {
-            time: '9:20 AM – 12:15 PM',
-            title: 'Brown Sakaisuji Line to Ogimachi Exit 2 → Kids Plaza Osaka',
-            summary: 'Nippombashi Exit 5 → Brown Line 5 stops north to Ogimachi Exit 2 elevator → Kids Plaza Osaka.',
-            phraseIds: ['tr-nippombashi-exit5', 'tr-ogimachi-exit2', 'tr-qr-voucher', 'tr-yoji'],
+            time: '9:20 AM – 9:50 AM',
+            title: 'Direct Subway to Kids Plaza Osaka (30 min buffer)',
+            summary: 'Nippombashi Exit 5 → Brown Sakaisuji Line northbound 5 stops (9 min) to Ogimachi Station (K12) → Exit 2 elevator opens right outside.',
+            phraseIds: ['tr-nippombashi-exit5', 'tr-ogimachi-exit2', 'tr-yoji'],
             details: [
-              'Walk 5 min to Nippombashi Station — Exit 5 (or Higashi / East Gate elevator) → Osaka Metro Sakaisuji Line (BROWN — K17) northbound (toward Tenjimbashisuji 6-chome / Kita-Senri) 5 stops (9 min) to Ogimachi Station (K12).',
-              'Take Ogimachi Exit 2 (elevator) — opens directly outside Kids Plaza Osaka.',
-              'Show pre-booked Klook/KKday mobile voucher to skip the 1F ticket line (Kids Town 4F, supermarket/post office 4F, Kantele TV Studio 3F, soap bubbles 5F).'
+              'Walk 5 min to Nippombashi Station — Exit 5 (or Higashi / East Gate elevator) → Osaka Metro Sakaisuji Line (BROWN — K17) northbound (toward Tenjimbashisuji 6-chome / Kita-Senri / Takatsuki-shi) 5 stops (9 min) to Ogimachi Station (K12).',
+              'Exit 2 (elevator) opens right outside Kids Plaza Osaka.'
             ],
             route: {
               label: 'Transit: Nippombashi → Kids Plaza (Ogimachi Exit 2)',
@@ -1222,14 +1272,31 @@
             }
           },
           {
-            time: '12:15 PM – 1:30 PM',
-            title: 'Tenjinbashisuji Arcade Lunch + Subway to Book Forest',
-            summary: 'Lunch next door (12:15–1:05 PM), then Brown Line 2 stops south to Kitahama Exit 26 / Naniwabashi Exit 2–3 elevator.',
-            phraseIds: ['tr-dining-table', 'tr-dining-kidfriendly', 'tr-nakanoshima-exits'],
+            time: '9:50 AM – 12:15 PM',
+            title: 'Kids Plaza Osaka',
+            summary: 'Show pre-booked Klook/KKday mobile voucher to skip 1F ticket line (Hundertwasser Kids Town 4F, supermarket/post office 4F, TV Studio 3F, soap bubbles 5F).',
+            phraseIds: ['tr-qr-voucher', 'tr-restroom'],
             details: [
-              '12:15 PM – 1:05 PM: Covered arcade lunch directly next door at Tenjinbashisuji Shopping Street.',
-              '1:05 PM – 1:30 PM (25 min buffer): Re-enter Ogimachi Station (K12) via Exit 2 → Osaka Metro Sakaisuji Line (BROWN — K12) southbound (toward Tengachaya) 2 stops (4 min) to Kitahama Station (K14).',
-              'Exit via Kitahama Exit 26 (stairs) OR walk through the underground concourse to Keihan Naniwabashi Station Exit 2 / Exit 3 (elevator), then cross Naniwabashi Bridge (4–5 min walk).'
+              'Show pre-booked Klook/KKday mobile voucher to skip the 1F ticket line (Hundertwasser Kids Town 4F, supermarket/post office 4F, Kantele TV Studio 3F, soap bubbles 5F).'
+            ]
+          },
+          {
+            time: '12:15 PM – 1:05 PM',
+            title: 'Covered Arcade Lunch (Tenjinbashisuji Shopping Street)',
+            summary: 'Step immediately next door into Tenjinbashisuji Shopping Street (Japan\'s longest covered shopping arcade) for a warm, go-with-the-flow sit-down lunch.',
+            phraseIds: ['tr-dining-table', 'tr-dining-kidfriendly'],
+            details: [
+              'Step immediately next door into Tenjinbashisuji Shopping Street (Japan\'s longest covered shopping arcade) for a warm, go-with-the-flow sit-down lunch without walking in the cold.'
+            ]
+          },
+          {
+            time: '1:05 PM – 1:30 PM',
+            title: '2-Stop Subway to Nakanoshima Children\'s Book Forest (25 min buffer)',
+            summary: 'Ogimachi (K12) → Brown Sakaisuji Line southbound 2 stops (4 min) to Kitahama (K14) → Exit 26 stairs or Keihan Naniwabashi Exit 2/3 elevator.',
+            phraseIds: ['tr-nakanoshima-exits'],
+            details: [
+              'Re-enter Ogimachi Station (K12) via Exit 2 → Osaka Metro Sakaisuji Line (BROWN — K12) southbound (toward Tengachaya) 2 stops (4 min) to Kitahama Station (K14).',
+              'Exit via Kitahama Exit 26 (stairs) OR walk through the underground concourse to Keihan Naniwabashi Station Exit 2 / Exit 3 (elevator), then walk 4–5 min across Naniwabashi Bridge to the Book Forest.'
             ],
             route: {
               label: 'Transit: Ogimachi → Nakanoshima Book Forest',
@@ -1240,22 +1307,22 @@
           },
           {
             time: '1:30 PM – 3:00 PM',
-            title: 'Nakanoshima Children\'s Book Forest (Session C)',
-            summary: 'Strict 90-min session (1:30 PM – 3:00 PM; free admission) — show reservation QR/number at entrance.',
+            title: 'Nakanoshima Children\'s Book Forest (Kodomo Hon no Mori Nakanoshima)',
+            summary: 'Session C (1:30 PM – 3:00 PM) — strict 90-minute complete changeover system (free admission). Show reservation QR/number at door.',
             phraseIds: ['tr-qr-voucher', 'tr-restroom'],
             details: [
-              'Show your reservation QR/number at the door (booked 14 days prior on Wed, Dec 2 at 9:00 AM SGT).',
-              'Strict Rules: No coin lockers inside (keep bags with you), no eating (lidded water bottles only), no tripods/selfie sticks.'
+              'Session: 1:30 PM – 3:00 PM (Session C) — strict 90-minute complete changeover system (free admission). Show your reservation QR/number at the door (booked 14 days prior on Wed, Dec 2 at 9:00 AM SGT).',
+              'Nuances to Know: There are no coin lockers inside (keep backpacks with you), no eating (lidded water bottles only), and no tripods/selfie sticks. Enjoy Tadao Ando\'s three-story curved timber-and-concrete architecture and river views while Ethan explores ~20,000 Japanese and English picture books in cozy reading nooks.'
             ]
           },
           {
-            time: '3:05 PM – 4:50 PM',
-            title: 'Nakanoshima Museum of Art, Osaka (Closes 5:00 PM; Last Entry 4:30 PM)',
-            summary: 'Teal Keihan Nakanoshima Line 1 stop west to Watanabebashi Exit 2 elevator (or 5-min taxi) → giant Ship\'s Cat & 5F galleries.',
+            time: '3:05 PM – 3:30 PM',
+            title: 'Transfer to Nakanoshima Museum of Art (25 min buffer)',
+            summary: 'Keihan Naniwabashi (KH51 Teal Line) westbound 1 stop to Watanabebashi (KH53) Exit 2 elevator + 5 min walk west (or 5-min taxi ~¥800–¥1,000).',
             phraseIds: ['tr-nakanoshima-exits'],
             details: [
-              '3:05 PM – 3:30 PM (25 min buffer): Enter Keihan Naniwabashi Station (KH51 — TEAL / LIGHT BLUE Keihan Nakanoshima Line) westbound (toward Nakanoshima) 1 stop (2 min) to Watanabebashi Station (KH53) → Exit 2 (elevator) → 5 min walk west (or 5-min taxi ~¥800–¥1,000).',
-              '2F deck giant Ship\'s Cat sculpture, 5F galleries (interactive installations), and 1F design shop.'
+              'Rail: Enter Keihan Naniwabashi Station (KH51 — Keihan Nakanoshima Line, TEAL / LIGHT BLUE) westbound (toward Nakanoshima) 1 stop (2 min) to Watanabebashi Station (KH53) → Exit 2 (elevator) → 5 min walk west.',
+              'Taxi option: 5-min taxi (~¥800–¥1,000) straight to the museum plaza to save Ethan\'s legs.'
             ],
             route: {
               label: 'Transit: Book Forest → Nakanoshima Museum of Art',
@@ -1265,22 +1332,46 @@
             }
           },
           {
-            time: '5:00 PM – 7:35 PM',
-            title: 'OSAKA Hikari-Renaissance Lights + Ramen Jikon Dinner + Subway Home',
-            summary: '5:00 PM river lights → Ramen Jikon at Nakanoshima Festival Plaza B1F (5:45–7:00 PM) → Brown Line from Kitahama home.',
-            phraseIds: ['tr-dining-table', 'tr-dining-kidfriendly', 'tr-dining-pay', 'tr-taxi-hotel'],
+            time: '3:30 PM – 4:50 PM',
+            title: 'Nakanoshima Museum of Art, Osaka (Closes 5:00 PM; Last Entry 4:30 PM)',
+            summary: 'Snap photos with giant Ship\'s Cat sculpture on 2F entrance deck, visit 5F galleries (interactive installations), and browse 1F design shop.',
+            phraseIds: ['tr-nakanoshima-exits'],
             details: [
-              '5:00 PM – 5:45 PM: Stroll east along the illuminated Nakanoshima river promenade toward Osaka City Central Public Hall (lights turn on at 5:00 PM).',
-              '5:45 PM – 7:00 PM: Dinner at Ramen Jikon (Nakanoshima Festival Plaza B1F, 3-2-4 Nakanoshima — right beside Watanabebashi & the lights; open Wed 5:00–9:00 PM; ~¥950–¥1,200/bowl for mild clam-salt shio or soy shoyu ramen, plus casual udon/tonkatsu on the same B1F floor).',
-              '7:00 PM – 7:35 PM: Walk 6 min east to Kitahama Station (K14) → Osaka Metro Sakaisuji Line (BROWN — K14) southbound (toward Tengachaya) 3 stops (6 min) directly to Nippombashi Station (K17) → Exit 5 (elevator) → 5 min walk south to Caption (alternative: Red Midosuji Line from Yodoyabashi M17 → Namba M20).'
+              'Snap photos with the giant Ship\'s Cat sculpture on the 2F entrance deck, visit the 5F galleries (including interactive touch-and-sit installations), and browse the 1F design shop.'
+            ]
+          },
+          {
+            time: '5:00 PM – 5:45 PM',
+            title: 'OSAKA Hikari-Renaissance Waterfront Lights',
+            summary: 'Stroll east along the illuminated Nakanoshima river promenade toward Osaka City Central Public Hall (lights turn on at 5:00 PM).',
+            details: [
+              'Stroll east along the illuminated Nakanoshima river promenade toward Osaka City Central Public Hall (lights turn on at 5:00 PM).'
+            ]
+          },
+          {
+            time: '5:45 PM – 7:00 PM',
+            title: 'Cheap & Good Dinner Near the Lights — Ramen Jikon (Nakanoshima Festival Plaza B1F)',
+            summary: '3-2-4 Nakanoshima, Kita-ku (right beside Watanabebashi Station & promenade; open Wed 5:00–9:00 PM; ~¥950–¥1,200/bowl clam-salt shio or soy shoyu).',
+            phraseIds: ['tr-dining-table', 'tr-dining-kidfriendly', 'tr-dining-pay'],
+            details: [
+              '3-2-4 Nakanoshima, Kita-ku (right beside Watanabebashi Station & the illuminated promenade; open Wed 5:00 PM – 9:00 PM; ~¥950–¥1,200/bowl for light clam-salt shio or soy shoyu ramen; clean indoor underground mall with casual udon/tonkatsu options on the same B1F floor).'
             ],
             route: {
               label: 'Walk: Museum → Ramen Jikon (Festival Plaza B1F)',
               origin: 'Nakanoshima Museum of Art, Osaka',
               destination: 'Nakanoshima Festival Plaza, Osaka',
               mode: 'walking'
-            },
-            secondaryRoute: {
+            }
+          },
+          {
+            time: '7:00 PM – 7:35 PM',
+            title: 'Direct Subway Return to Caption by Hyatt',
+            summary: 'Walk 6 min east to Kitahama Station (K14) → Brown Sakaisuji Line southbound 3 stops (6 min) directly to Nippombashi Station (K17) Exit 5.',
+            phraseIds: ['tr-sakaisuji-return', 'tr-taxi-hotel'],
+            details: [
+              'Walk 6 min east to Kitahama Station (K14) and board Osaka Metro Sakaisuji Line (BROWN — K14) southbound (toward Tengachaya) 3 stops (6 min) directly to Nippombashi Station (K17) → Exit 5 (or Higashi / East Gate elevator) → 5 min walk south to Caption. (Alternative: walk 5 min south to Yodoyabashi Station (M17) → Osaka Metro Midosuji Line (RED — M17) southbound 3 stops to Namba Station (M20).)'
+            ],
+            route: {
               label: 'Transit: Kitahama (Brown Line) → Caption Hotel',
               origin: 'Kitahama Station, Osaka',
               destination: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka',
@@ -1292,20 +1383,23 @@
       {
         id: 'day5',
         pillDate: 'Dec 17',
-        pillDay: 'Thu • Fly Home',
+        pillDay: 'Thu • 11:30 AM Home',
         shortDate: 'Thu, Dec 17',
-        fullTitle: 'Thu, Dec 17 — 8:00 AM Checkout, Onigiri Gorichan & 11:30 AM Flight Home',
-        area: 'Namba → KIX T1 → SIN',
+        fullTitle: 'Thu, Dec 17 — 7:30 AM Checkout & 11:30 AM Flight Home (TR 881)',
+        area: 'KIX Airport (Nankai Rapi:t β → KIX T1 → SIN)',
         events: [
           {
-            time: '8:00 AM – 8:30 AM',
-            title: 'Prompt 8:00 AM Checkout & Breakfast at Onigiri Gorichan (3F North Gate)',
-            summary: 'Check out 8:00 AM sharp → walk 400 m west on Nansan-dori to Nankai Namba 3F North Gate → warm hand-formed onigiri & miso soup before 8:30 AM Rapi:t.',
+            time: '7:30 AM – 8:30 AM',
+            title: 'Prompt Hotel Checkout, Directions to 3F North Gate & Breakfast at Onigiri Gorichan',
+            summary: 'Check out at 7:30 AM sharp → walk 400 m west on Nansan-dori to Nankai Namba 3F North Gate → Onigiri Gorichan breakfast inside gate before 8:30 AM Rapi:t β.',
             phraseIds: ['tr-namba-3f-rapit', 'tr-rapit-counter', 'tr-dining-pay', 'tr-yoji'],
             details: [
-              'Check out of Caption by Hyatt Namba Osaka at 8:00 AM sharp.',
-              'Walk 400 m (6–7 min flat with two 20 kg bags) straight west down Nansan-dori to Nankai Namba Station — South Exit (1F elevator up to 3F North Ticket Gate).',
-              'Tap into the 3F North Ticket Gate and stop at Onigiri Gorichan Nankai Namba Station (inside 3F North Gate; open 7:30 AM – 9:00 PM daily) for warm, freshly hand-formed rice balls (grilled salmon, mentaiko, soy-marinated egg yolk) and hot pork miso soup (tonjiru) to eat at the counter or onboard the 8:30 AM Rapi:t β.'
+              'Check out of Caption by Hyatt Namba Osaka at 7:30 AM sharp.',
+              'How to get from Caption by Hyatt Namba Osaka to Nankai Namba Station 3F North Gate (5–7 min flat walk, 400 m): Exit Caption by Hyatt Namba Osaka (2-7-5 Nippombashi) and walk straight west along Nansan-dori (なんさん通り) for 400 m, crossing Sakaisuji Avenue once (flat sidewalk, zero stairs; allow 6–8 min with two 20 kg suitcases).',
+              'Enter the Nankai Namba Station / Namba CITY Main Building on the street level (1F) and follow signs for Nankai Line (南海線) / Kansai Airport (関西空港) / 3F North Gate (3F北改札口).',
+              'Take the 1F elevator (best with two 20 kg bags) or escalators directly up to the 3F North Gate concourse. (Note: the 3F Ticket Counter opens at 9:00 AM, so if you need a manned counter at ~7:40 AM to buy or exchange tickets, stop at the 2F Service Center—open from 5:30 AM—first; otherwise use the ticket machines or scan your digital QR code directly at the 3F North Gate e-ticket lane.)',
+              'Breakfast Inside 3F North Gate: Pass through the 3F North Ticket Gate (using your Rapi:t QR code at the dedicated e-ticket gate, or tapping Digital ICOCA with your Rapi:t express ticket) and stop at Onigiri Gorichan Nankai Namba Station (located right inside 3F North Gate; open 7:30 AM – 9:00 PM daily) for warm, freshly hand-formed rice balls (grilled salmon, mentaiko, soy-marinated egg yolk) and hot pork miso soup (tonjiru) to eat at the counter or take onboard.',
+              'How to get from 3F North Gate to the Rapi:t Express (Platform 9): There are no stairs or escalators after passing through the 3F North Gate—the gate opens directly onto the same floor as all train platforms. Walk to the far right of the 3F platform concourse, following the purple floor markings and overhead signs for Platform 9 (Track 9 / Rapi:t ラピート)—all Rapi:t Express trains to Kansai Airport depart from Platform 9. Line up at your reserved car number on Platform 9 (Cars 1–4 are Regular Seats; Cars 5–6 are Super Seats) and stow your two 20 kg suitcases in the dedicated luggage racks near the train doors.'
             ],
             route: {
               label: 'Walk: Caption → Nankai Namba South Exit (400m)',
@@ -1320,7 +1414,7 @@
             summary: 'Board the 8:30 AM Nankai Rapi:t β (weekday schedule), arriving directly at Kansai Airport Station (Terminal 1) at 9:09 AM.',
             phraseIds: ['tr-rapit-counter', 'tr-yoji'],
             details: [
-              'Board the 8:30 AM Nankai Rapi:t β (weekday schedule), arriving directly at Kansai Airport Station (Terminal 1) at 9:09 AM (backup: 8:15 AM Airport Express arrives 9:00 AM).'
+              'Board the 8:30 AM Nankai Rapi:t β (weekday schedule), arriving directly at Kansai Airport Station (Terminal 1) at 9:09 AM (backup: the 8:15 AM Nankai Airport Express arrives at 9:00 AM).'
             ],
             route: {
               label: 'Transit: Nankai Namba → KIX T1',
@@ -1331,11 +1425,11 @@
           },
           {
             time: '9:09 AM – 11:30 AM',
-            title: 'KIX Terminal 1 Bag Drop, Security & Scoot TR 881 Home',
-            summary: 'Arrives 9:09 AM (80+ min cushion before 10:30 AM bag-drop cutoff); TR 881 (Seats 11D/11E) lands SIN T1 at 5:30 PM.',
+            title: 'KIX Terminal 1 Bag Drop, Security & Flight Home',
+            summary: 'Arrives 2 hours 21 minutes before your 11:30 AM Scoot TR 881 departure (over 80 min cushion before 10:30 AM bag-drop cutoff). Lands SIN T1 at 5:30 PM.',
             phraseIds: ['tr-restroom', 'tr-pharmacy-help'],
             details: [
-              'Drop two 20 kg checked bags before Scoot\'s strict 10:30 AM cutoff; TR 881 departs 11:30 AM and lands Singapore Changi Terminal 1 at 5:30 PM.'
+              'Arrives 2 hours 21 minutes before your 11:30 AM Scoot TR 881 departure (giving you over 80 minutes of cushion before Scoot\'s strict 60-minute / 10:30 AM bag-drop deadline for your two 20 kg bags), landing back at Singapore Changi Terminal 1 at 5:30 PM.'
             ]
           }
         ]
@@ -1600,19 +1694,18 @@
       }
     ];
 
-    // 5. GUIDE -> VENUE OPEN HOURS ONLY (NO CLOSED LABELS)
+    // 5. GUIDE -> VENUE OPEN HOURS ONLY (SYNCED WITH GOOGLE DOC APPENDIX B)
     const VENUE_HOURS = [
-      { name: 'Kuromon Market', hours: 'Daily 9:00 AM – 6:00 PM (individual stalls vary; most close 5:00–5:30 PM)', cutoff: 'Best window: 9:00 AM – 2:00 PM', status: 'Open daily', tags: ['mon', 'wed'], nuance: 'Free entry; arrive at 9:00 AM Mon, Dec 14 for a lighter seafood breakfast before Kaiyukan.' },
+      { name: 'Kuromon Market', hours: 'Daily 9:00 AM – 6:00 PM (individual stalls vary; most close 5:00–5:30 PM)', cutoff: 'Best window: 9:00 AM – 2:00 PM', status: 'Open daily (a few fish stalls close Sundays)', tags: ['mon', 'wed'], nuance: 'Free entry; arrive at 12:15 PM Sunday for full seafood stock before afternoon wind-down.' },
       { name: 'Shinsaibashi PARCO (6F) & Daimaru (9F)', hours: 'Retail: 10:00 AM – 8:00 PM | Dining floors: 11:00 AM – 10:00/11:00 PM', cutoff: 'Retail doors shut promptly at 8:00 PM', status: 'Open daily', tags: ['mon', 'wed'], nuance: 'Indoor & heated; 6F PARCO houses LEGO, SEGA, Godzilla, CAPCOM, Ghibli & Shin-chan; 9F Daimaru has Pokémon Center DX.' },
       { name: 'MontBell @ Namba City (South Bldg B1F)', hours: 'Daily 11:00 AM – 9:00 PM', cutoff: 'Retail doors close at 9:00 PM', status: 'Open daily', tags: ['mon', 'wed'], nuance: 'Connected to Nankai Namba Station (400 m from Caption); 10% tax-free with physical passport for Montbell U.L. Thermawrap Jacket Men\'s (#1101539, ~¥17,050).' },
       { name: 'Midosuji Boulevard Illuminations', hours: 'Nightly 5:00 PM – 1:00 AM (Nov 3 – Dec 31, 2026)', cutoff: 'Lights stay on past midnight', status: 'Open nightly', tags: ['mon', 'wed', 'night'], nuance: 'Free; 4 km of glowing ginkgo trees right beside Shinsaibashi-Suji.' },
-      { name: 'Osaka Aquarium Kaiyukan', hours: 'Daily 10:00 AM – 8:00 PM', cutoff: 'Last entry: 7:00 PM (no same-day re-entry)', status: 'Open Mon, Dec 14', tags: ['mon', 'wed'], nuance: 'Pre-book dated online e-ticket (11:00 AM timed entry) at kaiyukan.com to skip counter queue (¥2,800 adult + ¥700 child ages 3–6 = ¥3,500).' },
-      { name: 'LEGOLAND Discovery Center Osaka', hours: 'Mon–Fri: 10:00 AM – 6:00 PM | Sat–Sun: 10:00 AM – 7:00 PM', cutoff: 'Last entry: 4:00 PM on weekdays (3-hour timed stay limit)', status: 'Open Mon, Dec 14', tags: ['mon', 'wed'], nuance: 'Online timed ticket required in advance. Adults can only enter with a child. Weekday entries after 2:00 PM save ~20% online.' },
-      { name: 'Universal Studios Japan (USJ)', hours: '9:00 AM – 9:00 PM (gates often open 15–30 min early)', cutoff: 'Evening Christmas show at Gramercy Park starts ~5:30 PM', status: 'Open Tue, Dec 15', tags: ['mon', 'wed'], nuance: 'BOOKED (Klook): 1-Day Studio Passes (USJ-P1X000000JNPMM / JNPMN) + 2x Express Pass 5: Race & Minion Special (USJ-P1X000000102MV / 102MW). Timed slots: 11:20–12:20 Super Nintendo World™, 11:20–11:50 Mario Kart, 15:00–15:30 Villain-Con Minion Blast + untimed Minion Mayhem & JAWS.' },
-      { name: 'Kids Plaza Osaka', hours: '9:30 AM – 5:00 PM', cutoff: 'Last entry: 4:15 PM', status: 'Open Wed, Dec 16', tags: ['wed'], nuance: 'BOOKED: Advance mobile voucher skips the 1F ticket counter queue; same-day re-entry allowed with stub.' },
-      { name: 'Nakanoshima Children\'s Book Forest', hours: '9:30 AM – 5:00 PM (four 90-min sessions)', cutoff: 'Sessions: 9:30–11:00, 11:30–13:00, 13:30–15:00, 15:30–17:00', status: 'Open Wed, Dec 16', tags: ['wed'], nuance: 'Free admission. Online booking (100 slots/session) opens 14 days prior at 10:00 AM JST (9:00 AM SGT) = Wed, Dec 2 at 9:00 AM SGT (plus 50 walk-in spots 10 min before session).' },
-      { name: 'Nakanoshima Museum of Art, Osaka', hours: '10:00 AM – 5:00 PM (Fri until 8:00 PM)', cutoff: 'Last entry: 4:30 PM', status: 'Open Wed, Dec 16', tags: ['wed'], nuance: 'Walk-in tickets on 2F; giant Ship\'s Cat sculpture sits outside on the 2F deck.' },
-      { name: 'OSAKA Hikari-Renaissance (Nakanoshima)', hours: 'Nightly 5:00 PM – 10:00 PM (Dec 11 – Dec 25, 2026)', cutoff: 'Lights turn on at 5:00 PM', status: 'Open nightly', tags: ['mon', 'wed', 'night'], nuance: 'Free waterfront light installations right outside Book Forest / Festival Plaza on Wed, Dec 16.' }
+      { name: 'LEGOLAND Discovery Center Osaka', hours: 'Mon–Fri: 10:00 AM – 6:00 PM | Sat–Sun: 10:00 AM – 7:00 PM', cutoff: 'Last entry: 4:00 PM on weekdays (3-hour timed stay limit)', status: 'Open Mon, Dec 14', tags: ['mon', 'wed'], nuance: 'No walk-up counter tickets—must buy online in advance. Adults can only enter with a child. Weekday entries after 2:00 PM save ~20% online.' },
+      { name: 'Universal Studios Japan (USJ)', hours: '9:00 AM – 9:00 PM (gates often open 15–30 min early)', cutoff: 'Evening Christmas show at Gramercy Park starts ~5:30 PM', status: 'Open Tue, Dec 15 (Moderate crowds)', tags: ['mon', 'wed'], nuance: 'BOOKED (Klook): 1-Day Studio Passes (USJ-P1X000000JNPMM / JNPMN) + 2x Express Pass 5: Race & Minion Special (USJ-P1X000000102MV / 102MW). Timed slots: 11:20–12:20 Super Nintendo World™, 11:20–11:50 Mario Kart, 15:00–15:30 Villain-Con Minion Blast + untimed Minion Mayhem & JAWS. No re-entry; no outside food.' },
+      { name: 'Kids Plaza Osaka', hours: '9:30 AM – 5:00 PM', cutoff: 'Last entry: 4:15 PM', status: 'CLOSED Mon, Dec 14 (2nd Mon); Open Wed, Dec 16', tags: ['wed'], nuance: '¥1,500 adult / ¥500 preschooler (ages 3–5) or ¥800 age 6+. Advance online vouchers (Klook/KKday) let you skip the 1F ticket queue; same-day re-entry allowed with stub.' },
+      { name: 'Nakanoshima Children\'s Book Forest', hours: '9:30 AM – 5:00 PM (four 90-min sessions)', cutoff: 'Strict changeover: 9:30–11:00, 11:30–13:00, 13:30–15:00, 15:30–17:00', status: 'CLOSED Mondays; Open Wed, Dec 16', tags: ['wed'], nuance: 'Free admission. Online booking (100 slots/session) opens 14 days prior at 10:00 AM JST (9:00 AM SGT) = Wed, Dec 2 at 9:00 AM SGT (plus 50 walk-in spots 10 min before session).' },
+      { name: 'Nakanoshima Museum of Art, Osaka', hours: '10:00 AM – 5:00 PM (Fri until 8:00 PM)', cutoff: 'Last entry: 4:30 PM', status: 'CLOSED Mondays; Open Wed, Dec 16', tags: ['wed'], nuance: 'Walk-in tickets on 2F; giant Ship\'s Cat sculpture sits outside on the 2F deck.' },
+      { name: 'OSAKA Hikari-Renaissance (Nakanoshima)', hours: 'Nightly 5:00 PM – 10:00 PM (Dec 11 – Dec 25, 2026)', cutoff: 'Lights turn on at 5:00 PM', status: 'Open nightly during run', tags: ['mon', 'wed', 'night'], nuance: 'Free waterfront light installations right outside the museums/Book Forest on Wed, Dec 16.' }
     ];
 
     // 6. GUIDE -> ALL 29 DOOR-TO-DOOR GOOGLE MAPS ROUTES
@@ -1649,7 +1742,7 @@
       { day: 'day4', dayLabel: 'Wed, Dec 16', mode: 'walking', time: '5m', title: 'Art Museum → Ramen Jikon (Festival Plaza B1F)', origin: 'Nakanoshima Museum of Art, Osaka', destination: 'Nakanoshima Festival Plaza, Osaka', notes: 'Walk east along OSAKA Hikari-Renaissance waterfront lights to Festival Plaza B1F.' },
       { day: 'day4', dayLabel: 'Wed, Dec 16', mode: 'transit', time: '15m', title: 'Kitahama (Brown Line) → Nippombashi Exit 5', origin: 'Kitahama Station, Osaka', destination: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka', notes: 'Brown Sakaisuji Line 3 stops south directly to Nippombashi Exit 5 (or Red Midosuji Line from Yodoyabashi).' },
 
-      { day: 'day5', dayLabel: 'Thu, Dec 17', mode: 'walking', time: '6–7m (400m)', title: '8:00 AM Checkout: Caption → Nankai Namba 3F (Onigiri Gorichan)', origin: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka', destination: 'Nankai Namba Station, Osaka', notes: 'South Exit 1F elevator up to 3F North Ticket Gate → Onigiri Gorichan breakfast inside gate.' },
+      { day: 'day5', dayLabel: 'Thu, Dec 17', mode: 'walking', time: '6–7m (400m)', title: '7:30 AM Checkout: Caption → Nankai Namba 3F (Onigiri Gorichan)', origin: 'Caption by Hyatt Namba Osaka, 2-7-5 Nippombashi, Chuo-ku, Osaka', destination: 'Nankai Namba Station, Osaka', notes: 'South Exit 1F elevator up to 3F North Ticket Gate → Onigiri Gorichan breakfast inside gate.' },
       { day: 'day5', dayLabel: 'Thu, Dec 17', mode: 'transit', time: '39m', title: 'Nankai Namba → KIX T1 (8:30 AM Rapi:t β)', origin: 'Nankai Namba Station, Osaka', destination: 'Kansai International Airport Terminal 1, Osaka', notes: 'Arrives KIX T1 at 9:09 AM for 11:30 AM Scoot TR 881.' }
     ];
 
@@ -1880,7 +1973,7 @@
 
       const container = document.getElementById('plan-day-container');
       container.innerHTML = `
-        <!-- MINIMALIST FUNCTIONAL PRE-DEPARTURE TAP-TO-CHECK BAR -->
+        <!-- DAILY MUST-BRING REMINDER TAP-TO-CHECK BAR -->
         <div class="bg-white dark:bg-slate-900 rounded-2xl p-2 shadow-editorial border border-stone-200/80 dark:border-slate-800 flex items-center gap-1.5">
           ${['Passport', 'Powerbank', 'Water bottle'].map(item => {
             const checked = !!savedCarry[`${day.id}_${item}`];

@@ -6,10 +6,10 @@
   <title>Osaka 2026 • Keith & Ethan Travel Manager</title>
 
   <!-- Desktop Favicon & Mobile Home Screen Icons -->
-  <link rel="icon" type="image/png" href="/favicon.png" />
-  <link rel="shortcut icon" type="image/png" href="/favicon.png" />
-  <link rel="apple-touch-icon" href="/web%20app%20icon.png" />
-  <link rel="icon" type="image/png" sizes="192x192" href="/web%20app%20icon.png" />
+  <link rel="icon" type="image/png" href="/assets/travel%20manager%20favicon.png" />
+  <link rel="shortcut icon" type="image/png" href="/assets/travel%20manager%20favicon.png" />
+  <link rel="apple-touch-icon" href="/assets/web%20app.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/web%20app.png" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="Osaka 2026" />
@@ -137,48 +137,6 @@
       <!-- TAB 1: PLAN (CLEAN DAY-BY-DAY ITINERARY)               -->
       <!-- ====================================================== -->
       <section id="tab-plan" class="space-y-4">
-        <!-- PRE-TRIP ACTION CHECKLIST CARD -->
-        <div class="bg-white dark:bg-slate-900 rounded-3xl p-5 shadow-editorial dark:border dark:border-slate-800/80 space-y-3">
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-bold uppercase tracking-wider text-rose-600 dark:text-rose-400 flex items-center gap-1.5">
-              <i data-lucide="check-square" class="w-4 h-4"></i> Pre-Trip Action Checklist
-            </span>
-            <span class="text-[11px] font-mono text-slate-400">In Priority Order</span>
-          </div>
-
-          <div class="space-y-2">
-            <div class="p-3 rounded-2xl bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200/70 dark:border-amber-900/40 space-y-1">
-              <div class="flex items-center justify-between text-xs font-bold text-amber-900 dark:text-amber-300">
-                <span>1. Nakanoshima Book Forest Reservation</span>
-                <span class="font-mono text-[11px] text-amber-700 dark:text-amber-400">Wed, Dec 2 @ 9:00 AM SGT</span>
-              </div>
-              <p class="text-[12px] text-slate-600 dark:text-slate-300 leading-snug">
-                Set calendar alert for Wed, Dec 2 at 9:00 AM SGT (10:00 AM JST) to book free Wed, Dec 16 Session C (13:30–15:00) at <a href="https://kodomohonnomori-osaka.resv.jp" target="_blank" rel="noopener noreferrer" class="text-rose-600 underline">kodomohonnomori-osaka.resv.jp</a>.
-              </p>
-            </div>
-
-            <div class="p-3 rounded-2xl bg-stone-50 dark:bg-slate-800/60 border border-stone-200/60 dark:border-slate-800 space-y-1">
-              <div class="flex items-center justify-between text-xs font-bold text-slate-900 dark:text-white">
-                <span>2. LEGOLAND Discovery Center Osaka</span>
-                <span class="font-mono text-[11px] text-slate-500">1–2 Weeks Prior</span>
-              </div>
-              <p class="text-[12px] text-slate-600 dark:text-slate-300 leading-snug">
-                Reserve timed entry online for Mon, Dec 14 at 1:30 PM or 2:00 PM (entries after 2:00 PM qualify for ~20% weekday afternoon discount).
-              </p>
-            </div>
-
-            <div class="p-3 rounded-2xl bg-stone-50 dark:bg-slate-800/60 border border-stone-200/60 dark:border-slate-800 space-y-1">
-              <div class="flex items-center justify-between text-xs font-bold text-slate-900 dark:text-white">
-                <span>3. Kids Plaza Osaka Online Tickets</span>
-                <span class="font-mono text-[11px] text-slate-500">Advance Purchase</span>
-              </div>
-              <p class="text-[12px] text-slate-600 dark:text-slate-300 leading-snug">
-                Buy 1 Adult + 1 Child mobile voucher via Klook/KKday before Wed, Dec 16 to skip the 1F ticket counter line on arrival.
-              </p>
-            </div>
-          </div>
-        </div>
-
         <div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-0.5" id="day-pills-container"></div>
         <div id="plan-day-container" class="space-y-4"></div>
       </section>
@@ -1891,15 +1849,10 @@
           <button
             type="button"
             onclick="toggleDetails('${panelId}', this)"
-            class="w-full py-2.5 px-3.5 rounded-2xl bg-amber-50/80 dark:bg-slate-800/70 border border-amber-200/80 dark:border-slate-700/80 hover:border-amber-400 dark:hover:border-rose-500 flex items-center justify-between text-left transition"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-amber-50/80 dark:bg-slate-800/70 border border-amber-200/80 dark:border-slate-700/80 hover:border-amber-400 dark:hover:border-rose-500 text-amber-900 dark:text-amber-300 text-xs font-semibold transition"
           >
-            <span class="text-xs font-semibold text-amber-900 dark:text-amber-300 flex items-center gap-1.5">
-              <i data-lucide="languages" class="w-3.5 h-3.5 text-amber-700 dark:text-amber-400 shrink-0"></i>
-              <span>Japanese phrases (${matched.length})</span>
-            </span>
-            <span class="toggle-chevron inline-flex text-amber-700 dark:text-amber-400 transition-transform duration-200">
-              <i data-lucide="chevron-down" class="w-4 h-4 shrink-0"></i>
-            </span>
+            <i data-lucide="languages" class="w-3.5 h-3.5 text-amber-700 dark:text-amber-400 shrink-0"></i>
+            <span>Japanese phrases (${matched.length})</span>
           </button>
 
           <div id="${panelId}" class="hidden pt-2 space-y-1.5">

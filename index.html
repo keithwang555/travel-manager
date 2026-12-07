@@ -385,6 +385,86 @@
               </div>
             </div>
           </div>
+
+          <!-- LEGOLAND DISCOVERY CENTER OSAKA (BOOKED VIA KLOOK) -->
+          <div class="bg-white dark:bg-slate-900 rounded-3xl p-5 shadow-editorial dark:border dark:border-slate-800/80 space-y-4">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <div class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                  <span class="text-xs font-medium text-emerald-600 dark:text-emerald-400">Booked via Klook • Mon, Dec 14</span>
+                  <span id="badge-asset-legoland" class="hidden px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 text-[10px] font-mono font-semibold">PDF Saved</span>
+                </div>
+                <h3 class="text-[15px] font-bold text-slate-900 dark:text-white mt-1">LEGOLAND Discovery Center Osaka</h3>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Mon, Dec 14 (3:00 PM Timed Entry) • Tempozan Marketplace 3F</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-2">
+              <button onclick="openPdfFile('legoland')" class="flex-1 py-2.5 px-3.5 rounded-2xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs font-semibold flex items-center justify-center gap-1.5">
+                <i data-lucide="file-text" class="w-3.5 h-3.5"></i> Open LEGOLAND PDF
+              </button>
+              <button onclick="openTranslatorFromHeader('tickets')" class="py-2.5 px-3.5 rounded-2xl bg-rose-50 dark:bg-rose-950/40 text-rose-600 dark:text-rose-400 text-xs font-semibold flex items-center gap-1.5">
+                <i data-lucide="languages" class="w-3.5 h-3.5"></i> Entry JP
+              </button>
+              <label class="p-2.5 rounded-2xl bg-stone-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 cursor-pointer" title="Upload LEGOLAND PDF">
+                <i data-lucide="upload" class="w-4 h-4"></i>
+                <input type="file" accept="application/pdf,image/*" class="hidden" onchange="handleVaultUpload(event, 'legoland')" />
+              </label>
+            </div>
+
+            <div>
+              <button onclick="toggleDetails('wallet-legoland-details', this)" class="w-full pt-2 border-t border-stone-100 dark:border-slate-800 flex items-center justify-between text-left text-xs font-medium text-slate-500 hover:text-slate-900 dark:hover:text-white transition">
+                <span>View entry rules & station exit</span>
+                <span class="toggle-chevron inline-flex transition-transform duration-200"><i data-lucide="chevron-down" class="w-4 h-4 shrink-0"></i></span>
+              </button>
+              <div id="wallet-legoland-details" class="hidden pt-3 space-y-2 text-[13px] text-slate-600 dark:text-slate-300">
+                <div>• <strong>Timed Entry:</strong> Open Mondays 10:00 AM – 6:00 PM (last admission 4:00 PM; Klook 3:00 PM slot). Remember <strong>socks for Ethan</strong> for the LEGO City Play Zone.</div>
+                <div>• <strong>Subway Exit:</strong> Green Chuo Line to <strong>Osakako Station (C11) — Exit 1 (elevator)</strong>, 5–8 min walk north to Tempozan Marketplace 3F.</div>
+                <div>• <strong>Highlights:</strong> Kingdom Quest, Merlin's Apprentice, 4D LEGO Cinema, LEGO City Play Zone & Miniland Osaka.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- NAKANOSHIMA CHILDREN'S BOOK FOREST -->
+          <div class="bg-white dark:bg-slate-900 rounded-3xl p-5 shadow-editorial dark:border dark:border-slate-800/80 space-y-4">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <div class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                  <span class="text-xs font-medium text-emerald-600 dark:text-emerald-400">Reserved • Wed, Dec 16</span>
+                  <span id="badge-asset-book_forest" class="hidden px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 text-[10px] font-mono font-semibold">PDF Saved</span>
+                </div>
+                <h3 class="text-[15px] font-bold text-slate-900 dark:text-white mt-1">Nakanoshima Children's Book Forest</h3>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Wed, Dec 16 (1:30 PM – 3:00 PM • Session C) • Free Entry</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-2">
+              <button onclick="openPdfFile('book_forest')" class="flex-1 py-2.5 px-3.5 rounded-2xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs font-semibold flex items-center justify-center gap-1.5">
+                <i data-lucide="file-text" class="w-3.5 h-3.5"></i> Open Book Forest PDF
+              </button>
+              <button onclick="openTranslatorFromHeader('tickets')" class="py-2.5 px-3.5 rounded-2xl bg-rose-50 dark:bg-rose-950/40 text-rose-600 dark:text-rose-400 text-xs font-semibold flex items-center gap-1.5">
+                <i data-lucide="languages" class="w-3.5 h-3.5"></i> Entry JP
+              </button>
+              <label class="p-2.5 rounded-2xl bg-stone-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 cursor-pointer" title="Upload Book Forest PDF">
+                <i data-lucide="upload" class="w-4 h-4"></i>
+                <input type="file" accept="application/pdf,image/*" class="hidden" onchange="handleVaultUpload(event, 'book_forest')" />
+              </label>
+            </div>
+
+            <div>
+              <button onclick="toggleDetails('wallet-book-forest-details', this)" class="w-full pt-2 border-t border-stone-100 dark:border-slate-800 flex items-center justify-between text-left text-xs font-medium text-slate-500 hover:text-slate-900 dark:hover:text-white transition">
+                <span>View entry rules & station exit</span>
+                <span class="toggle-chevron inline-flex transition-transform duration-200"><i data-lucide="chevron-down" class="w-4 h-4 shrink-0"></i></span>
+              </button>
+              <div id="wallet-book-forest-details" class="hidden pt-3 space-y-2 text-[13px] text-slate-600 dark:text-slate-300">
+                <div>• <strong>Session C (1:30 PM – 3:00 PM):</strong> Strict 90-minute complete changeover system; show reservation QR/number at the door.</div>
+                <div>• <strong>Subway Exit:</strong> Brown Sakaisuji Line to Kitahama (K14) Exit 26, or underground concourse to <strong>Keihan Naniwabashi Exit 2 / 3 (elevator)</strong> + 4–5 min walk across Naniwabashi Bridge.</div>
+                <div>• <strong>House Rules:</strong> No coin lockers inside (keep backpacks with you), no eating (lidded water bottles only), and no tripods/selfie sticks.</div>
+              </div>
+            </div>
+          </div>
         </div>
 
         <!-- 4. S$1,000 (~¥123,500) ON-GROUND BUDGET & PAYMENT SPLIT CARD (APPENDIX D SYNCED) -->
@@ -1709,7 +1789,9 @@
       scoot: 'Scoot Flights Itinerary (EYC6JZ)',
       usj_studio: 'USJ 1-Day Studio Passes (JNPMM / JNPMN)',
       usj_express: 'USJ Express Pass 5 (102MV / 102MW)',
-      kids_plaza: 'Kids Plaza Osaka Voucher (Wed, Dec 16)'
+      kids_plaza: 'Kids Plaza Osaka Voucher (Wed, Dec 16)',
+      legoland: 'LEGOLAND Discovery Center Osaka (Mon, Dec 14 • 3:00 PM)',
+      book_forest: 'Nakanoshima Children\'s Book Forest (Wed, Dec 16 • Session C)'
     };
 
     // STATE
@@ -1799,6 +1881,8 @@
       show('badge-asset-scoot', !!vaultCache['scoot']);
       show('badge-asset-usj', !!(vaultCache['usj_studio'] || vaultCache['usj_express']));
       show('badge-asset-kids_plaza', !!vaultCache['kids_plaza']);
+      show('badge-asset-legoland', !!vaultCache['legoland']);
+      show('badge-asset-book_forest', !!vaultCache['book_forest']);
     }
 
     // ========================================================
@@ -2181,7 +2265,9 @@
           scoot: '/docs/Itinerary_EYC6JZ.pdf',
           usj_studio: '/docs/usj_studio_pass.pdf',
           usj_express: '/docs/express_pass.pdf',
-          kids_plaza: '/docs/kids_plaza.pdf'
+          kids_plaza: '/docs/kids_plaza.pdf',
+          legoland: '/docs/legoland.pdf',
+          book_forest: '/docs/book_forest.pdf'
         };
         source = defaults[key];
       }

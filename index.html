@@ -836,14 +836,10 @@
       return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
     }
 
-    function updateFxBadge() {
+    function updateFxBadge(isSyncing = false) {
       const badge = document.getElementById('fx-rate-badge');
       if (!badge) return;
-      if (jpyToSgdRate && !isNaN(jpyToSgdRate)) {
-        badge.textContent = `¥1,000 = S$${(1000 * jpyToSgdRate).toFixed(2)}`;
-      } else {
-        badge.textContent = 'Fetching rate...';
-      }
+      badge.textContent = isSyncing ? 'Syncing...' : 'Sync';
     }
 
     function convertJpyToSgd() {
@@ -876,6 +872,8 @@
         return;
       }
 
+      if (force) updateFxBadge(true);
+
       const bust = `_t=${Date.now()}`;
       const sources = [
         async () => {
@@ -898,22 +896,26 @@
         }
       ];
 
-      for (const loadRate of sources) {
-        try {
-          const rate = await loadRate();
-          if (rate && !isNaN(rate) && rate > 0) {
-            jpyToSgdRate = rate;
-            lastFxFetchDate = todayKey;
-            localStorage.setItem('osaka_jpy_sgd_rate', String(jpyToSgdRate));
-            localStorage.setItem('osaka_jpy_sgd_date', todayKey);
-            updateFxBadge();
-            convertJpyToSgd();
-            if (force) showToast(`FX updated: ¥1,000 = S$${(1000 * jpyToSgdRate).toFixed(2)}`);
-            return;
+      try {
+        for (const loadRate of sources) {
+          try {
+            const rate = await loadRate();
+            if (rate && !isNaN(rate) && rate > 0) {
+              jpyToSgdRate = rate;
+              lastFxFetchDate = todayKey;
+              localStorage.setItem('osaka_jpy_sgd_rate', String(jpyToSgdRate));
+              localStorage.setItem('osaka_jpy_sgd_date', todayKey);
+              convertJpyToSgd();
+              if (force) showToast(`FX synced: ¥1,000 = S$${(1000 * jpyToSgdRate).toFixed(2)}`);
+              return;
+            }
+          } catch (e) {
+            // Try next daily FX source
           }
-        } catch (e) {
-          // Try next daily FX source
         }
+        if (force) showToast('FX sync unavailable offline');
+      } finally {
+        updateFxBadge(false);
       }
     }
 

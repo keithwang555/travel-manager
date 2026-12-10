@@ -1923,7 +1923,19 @@
       lucide.createIcons();
     }
 
+    function ensureDailyCarryFresh() {
+      const todayKey = getTodayDateKey();
+      const lastDate = localStorage.getItem('osaka_daily_carry_date_v1');
+      if (lastDate !== todayKey) {
+        localStorage.setItem('osaka_daily_carry_v1', '{}');
+        localStorage.setItem('osaka_daily_carry_date_v1', todayKey);
+        return true;
+      }
+      return false;
+    }
+
     function toggleDailyItem(dayId, itemName) {
+      ensureDailyCarryFresh();
       const saved = JSON.parse(localStorage.getItem('osaka_daily_carry_v1') || '{}');
       const key = `${dayId}_${itemName}`;
       saved[key] = !saved[key];
@@ -1976,6 +1988,7 @@
       const day = ITINERARY_DAYS.find(d => d.id === activeDayId);
       if (!day) return;
 
+      ensureDailyCarryFresh();
       const savedCarry = JSON.parse(localStorage.getItem('osaka_daily_carry_v1') || '{}');
       const savedUsj = JSON.parse(localStorage.getItem('osaka_usj_pass5_done') || '{}');
       const doneUsjCount = USJ_PASS5_RIDES.filter(r => savedUsj[r.id]).length;
@@ -2547,6 +2560,10 @@
 
     document.addEventListener('visibilitychange', () => {
       if (document.visibilityState === 'visible') {
+        if (ensureDailyCarryFresh()) {
+          renderPlanDay();
+          lucide.createIcons();
+        }
         fetchJpyToSgdRate(false);
         fetchOsakaWeather();
       }
@@ -2768,6 +2785,10 @@
     function updateJstClock() {
       const jst = new Date().toLocaleTimeString('en-GB', { timeZone: 'Asia/Tokyo', hour: '2-digit', minute: '2-digit' });
       document.getElementById('jst-clock').textContent = jst;
+      if (ensureDailyCarryFresh()) {
+        renderPlanDay();
+        lucide.createIcons();
+      }
     }
 
     // ========================================================
